@@ -1,4 +1,4 @@
-# Clippings 4.1 Planning
+A tentative list of features and improvements being planned for Clippings 4.1
 
 - Integration with Firefox Australis UI
 - Remove option to export to Clippings 1.x format
