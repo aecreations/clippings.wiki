@@ -3,6 +3,7 @@ A tentative list of features and improvements being planned for upcoming release
 **Version 4.0.2:**
 - Bug fix: Placeholder prompt does not appear if the placeholder name contains special characters ([issue #2](https://github.com/aecreations/clippings/issues/2))
 - Bug fix: Clippings Manager - On Mac OS X, menu items in Find Bar scope menu are not toggling correctly ([issue #1](https://github.com/aecreations/clippings/issues/1))
+- Clippings Manager: removal of "active" toolbar button icon when the mouse button is clicked.  It is annoying and is only needed for Mac OS X
 
 
 **Version 4.1:**
