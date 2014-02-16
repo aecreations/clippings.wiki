@@ -1,4 +1,4 @@
-A tentative list of features and improvements being planned for upcoming releases of Clippings.
+A list of features and improvements being planned for upcoming releases of Clippings.
 
 **Version 4.1:**
 - [DONE] ~~Integration with Firefox Australis UI~~
