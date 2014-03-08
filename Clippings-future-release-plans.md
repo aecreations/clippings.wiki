@@ -8,4 +8,4 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - [DONE] ~~Remove option to export to Clippings 1.x format ([issue #3](https://github.com/aecreations/clippings/issues/3))~~
 
 **Post-4.1:**
-- Get rid of remaining invocations to deprecated method nsIFilePicker.show() - replace with new, asynchronous call, nsIFilePicker.open()
+- Get rid of remaining invocations to deprecated XPCOM method nsIFilePicker.show() - replace with new, asynchronous call, nsIFilePicker.open()
