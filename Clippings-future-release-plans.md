@@ -2,7 +2,7 @@ A list of features and improvements being planned for upcoming releases of Clipp
 
 **Post-4.1:**
 - Integration with Firefox Sync
-- Integration with Google Drive, and Dropbox; maybe others as well?
+- Integration with Google Drive and Dropbox; maybe others as well?
 - Another way to paste a clipping - incremental search on clipping name
 - Default values for placeholders ([issue #5](https://github.com/aecreations/clippings/issues/5))
 - Select a placeholder value from a predetermined list of choices ([issue #6](https://github.com/aecreations/clippings/issues/6))
