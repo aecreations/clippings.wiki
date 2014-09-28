@@ -12,4 +12,4 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - Improved extension icon, and an improved toolbar icon that integrates with the Windows version of Firefox and Thunderbird
 - Maintenance: nsIClippingsService: API clean-up
 - Maintenance: Get rid of remaining invocations to deprecated XPCOM method nsIFilePicker::show() - replace with new, asynchronous call, nsIFilePicker::open()
-- Maintenance: Rename JS function selectFolder() in new.xul to prevent misleading AMO validation warnings ([issue #11](https://github.com/aecreations/clippings/issues/11))
+- ~~Maintenance: Rename JS function selectFolder() in new.xul to prevent misleading AMO validation warnings ([issue #11](https://github.com/aecreations/clippings/issues/11))~~
