@@ -2,7 +2,7 @@ A list of features and improvements being planned for upcoming releases of Clipp
 
 **Version 5.0**
 - Refactor Firefox overlay code to work with e10s (multi-process Firefox)
-- Integration with Firefox Sync
+- Integration with ~~Firefox Sync~~ Dropbox
 - Select a placeholder value from a predetermined list of choices ([issue #6](https://github.com/aecreations/clippings/issues/6))
 - Embed source URL of clipping ([issue #13](https://github.com/aecreations/clippings/issues/13))
 - Another way to paste a clipping - incremental search on clipping name
