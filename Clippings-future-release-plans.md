@@ -5,6 +5,7 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - Integration with ~~Firefox Sync~~ Dropbox (using their [Datastore API](https://www.dropbox.com/developers/datastore))
 - Select a placeholder value from a predetermined list of choices ([issue #6](https://github.com/aecreations/clippings/issues/6))
 - Embed source URL of clipping ([issue #13](https://github.com/aecreations/clippings/issues/13))
+- Make placeholders more discoverable in Clippings Manager ([issue #27](https://github.com/aecreations/clippings/issues/27))
 - Another way to paste a clipping - incremental search on clipping name
 - ~~Maintenance: aeIClippingsService: API clean-up: get rid of extranous method aeIClippingsService.flushDataSrcEx()~~
 - Maintenance: Get rid of remaining invocations to deprecated XPCOM method nsIFilePicker::show() - replace with new, asynchronous call, nsIFilePicker::open()
