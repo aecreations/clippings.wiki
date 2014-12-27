@@ -10,7 +10,7 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - Make placeholders more discoverable in Clippings Manager ([issue #27](https://github.com/aecreations/clippings/issues/27))
 - Another way to paste a clipping - incremental search on clipping name
 - ~~Maintenance: aeIClippingsService: API clean-up: get rid of extranous method aeIClippingsService.flushDataSrcEx()~~
-- Maintenance: Get rid of remaining invocations to deprecated XPCOM method nsIFilePicker::show() - replace with new, asynchronous call, nsIFilePicker::open()
+- [WONTFIX] ~~Maintenance: Get rid of remaining invocations to deprecated XPCOM method nsIFilePicker::show() - replace with new, asynchronous call, nsIFilePicker::open()~~
 - New Clipping dialog UI refresh
 - Update all UI graphics, including the toolbar icons in Clippings Manager
 - Improved extension icon, and an improved toolbar icon that integrates with the Windows version of Firefox and Thunderbird
