@@ -5,6 +5,7 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - [IN PROGRESS] Default values for placeholders ([issue #5](https://github.com/aecreations/clippings/issues/5))
 - [IN PROGRESS] New Clipping dialog UI refresh
 - [IN PROGRESS] Clippings Manager UI refresh (except toolbar icons, which is covered separately)
+- Color code clippings
 - Make placeholders more discoverable in Clippings Manager ([issue #27](https://github.com/aecreations/clippings/issues/27))
 - Refactor Firefox overlay code to work with e10s (multi-process Firefox)
 - Select a placeholder value from a predetermined list of choices ([issue #6](https://github.com/aecreations/clippings/issues/6))
