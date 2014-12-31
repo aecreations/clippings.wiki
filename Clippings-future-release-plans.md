@@ -1,7 +1,6 @@
 A list of features and improvements being planned for upcoming releases of Clippings.
 
 **Version 5.0**
-- Integration with ~~Firefox Sync~~ Dropbox (using their [Datastore API](https://www.dropbox.com/developers/datastore))
 - [IN PROGRESS] Embed source URL of clipping ([issue #13](https://github.com/aecreations/clippings/issues/13))
 - [IN PROGRESS] Default values for placeholders ([issue #5](https://github.com/aecreations/clippings/issues/5))
 - [IN PROGRESS] New Clipping dialog UI refresh
@@ -16,6 +15,6 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - Improved extension icon, and an improved toolbar icon that integrates with the Windows version of Firefox and Thunderbird
 
 **Future versions**
-- Integration with Google Drive and Dropbox; maybe others as well?
+- Integration with Firefox Sync (subject to availability of an API)
 - Update an existing clipping from selected text ([issue #9](https://github.com/aecreations/clippings/issues/9))
 - ~~Maintenance: Rename JS function selectFolder() in new.xul to prevent misleading AMO validation warnings ([issue #11](https://github.com/aecreations/clippings/issues/11))~~
