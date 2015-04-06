@@ -1,6 +1,8 @@
 A list of features and improvements being planned for upcoming releases of Clippings.
 
 **Version 5.0**
+- Handle import and export of color-coded clippings
+- Handle undo and redo of editing or deleting color-coded clippings
 - [IN PROGRESS] Embed source URL of clipping ([issue #13](https://github.com/aecreations/clippings/issues/13))
 - [IN PROGRESS] New Clipping dialog UI refresh
 - [IN PROGRESS] Clippings Manager UI refresh (except toolbar icons, which is covered separately)
