@@ -1,7 +1,7 @@
 A list of features and improvements being planned for upcoming releases of Clippings.
 
 **Version 5.0**
-- [IN PROGRESS] Embed source URL of clipping ([issue #13](https://github.com/aecreations/clippings/issues/13))
+- [IN PROGRESS] Embed source URL of clipping ([issue #13](https://github.com/aecreations/clippings/issues/13)).  Address user privacy ([as discussed in the comments](https://github.com/aecreations/clippings/issues/13#issuecomment-68214621))
 - [IN PROGRESS] New Clipping dialog UI refresh
 - [IN PROGRESS] Clippings Manager UI refresh (except toolbar icons, which is covered separately)
 - Make placeholders more discoverable in Clippings Manager ([issue #27](https://github.com/aecreations/clippings/issues/27))
