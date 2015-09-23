@@ -8,7 +8,7 @@
 - Clippings Manager: improvements to action buttons on source web page address bar
 - Clippings Manager: move menu options for hiding/showing of status bar, placeholder bar and source web page address bar into a new "Show/Hide" submenu of the Tools menu
 
-**5.0 release candidate 1 - code freeze**
+**5.0 release candidate - code freeze**
 - Fixes for high-priority bugs
 - Updated localizations
 
