@@ -10,6 +10,7 @@
 
 **5.0 release candidate 1 - code freeze**
 - Fixes for high-priority bugs
+- Localized UI
 
 **5.0 - release to web**
 - Fixes for any blocker bugs
