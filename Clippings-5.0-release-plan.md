@@ -2,6 +2,8 @@
 - UI refresh: new overlay toolbar icon, new icons for the Clippings context menu, Clippings Manager, and extension preferences
 - Options to include source web page addresses when exporting clippings, and remove all source web page addresses from any clippings that have them
 - Fixed: label picker palette didn't display properly on Mac OS X
+- Turn off all debugging functionality
+- Enable compatibility shims for multi-process Firefox (Electrolysis or e10s)
 
 **5.0 beta 2 - UI string freeze** _(upload this to Babelzilla for translation)_
 - Improvements to icons, where needed
