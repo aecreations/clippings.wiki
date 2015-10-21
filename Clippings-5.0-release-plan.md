@@ -1,4 +1,4 @@
-**5.0 beta 1 - feature freeze**
+**5.0 beta 1 - feature freeze (COMPLETED)**
 - UI refresh: new overlay toolbar icon, new icons for the Clippings context menu, Clippings Manager, and extension preferences
 - Options to include source web page addresses when exporting clippings, and remove all source web page addresses from any clippings that have them
 - Fixed: label picker palette didn't display properly on Mac OS X
