@@ -4,7 +4,7 @@
 - Fixed: label picker palette didn't display properly on Mac OS X
 
 **5.0 beta 2 - UI string freeze** _(upload this to Babelzilla for translation)_
-- Insert a clipping from the shortcut key listing dialog, if invoked from CTRL+ALT+V (frequent feature request from users)
+- Insert a clipping from the shortcut key listing dialog, if invoked from CTRL+ALT+V ([issue #40](https://github.com/aecreations/clippings/issues/40))
 - Improvements to icons, where needed.  Also, new option to use alternate colors for the toolbar icon that are compatible with dark-colored toolbar backgrounds
 - Clippings Manager: improvements to action buttons on source web page address bar
 - Clippings Manager: move menu options for hiding/showing of status bar, placeholder bar and source web page address bar into a new "Show/Hide" submenu of the Tools menu
