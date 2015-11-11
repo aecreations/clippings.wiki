@@ -3,7 +3,7 @@
 - Options to include source web page addresses when exporting clippings, and remove all source web page addresses from any clippings that have them
 - Fixed: label picker palette didn't display properly on Mac OS X
 
-**5.0 beta 2 - UI string freeze** _(upload this to Babelzilla for translation)_
+**5.0 beta 2 - UI string freeze (COMPLETED)** _(upload this to Babelzilla for translation)_
 - Insert a clipping from the shortcut key listing dialog, if invoked from CTRL+ALT+V ([issue #40](https://github.com/aecreations/clippings/issues/40))
 - Improvements to icons, where needed
 - Clippings Manager: improvements to action buttons on source web page address bar
