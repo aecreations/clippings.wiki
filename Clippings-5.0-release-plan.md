@@ -12,6 +12,7 @@
 **5.0 release candidate - code freeze**
 - Turn off all debugging functionality
 - Fixes for high-priority bugs
+- Remove usage of deprecated FUEL library
 - Automatically use alternate colors for the toolbar icon that are compatible with dark-colored toolbar backgrounds
 - Overlay icons for Firefox on Windows 10 (see [issue #38](https://github.com/aecreations/clippings/issues/38))
 - Updated localizations
