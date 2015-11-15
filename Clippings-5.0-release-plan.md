@@ -11,7 +11,7 @@
 
 **5.0 beta 3**
 - Remove usage of deprecated FUEL/STEEL library
-- Fixes to UI bugs in Clippings Manager and extension preferences dialog
+- Fixes to UI bugs in New Clipping dialog, extension preferences window, and Clippings Manager 
 
 **5.0 release candidate - code freeze**
 - Turn off all debugging functionality
