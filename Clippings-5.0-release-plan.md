@@ -26,4 +26,5 @@
 **5.0 - release to web**
 - Fixes for any blocker bugs
 - Update sample clippings datasource with demos of 5.0-specific features
+- Check in Inkscape graphic source files to SF repository
 
