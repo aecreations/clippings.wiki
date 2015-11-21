@@ -14,6 +14,7 @@
 - Fixes to UI bugs in New Clipping dialog, extension preferences window, and Clippings Manager 
 - Complete testing of upgrade from version 4.1.2
 - Complete testing of clean installation
+- Complete testing on Linux (Ubuntu)
 
 **5.0 release candidate - code freeze**
 - Turn off all debugging functionality
