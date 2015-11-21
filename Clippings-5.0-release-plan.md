@@ -13,7 +13,7 @@
 - Remove usage of deprecated FUEL/STEEL library
 - Fixes to UI bugs in New Clipping dialog, extension preferences window, and Clippings Manager 
 - Complete testing of upgrade from version 4.1.2
-- Complete testing of new user installation
+- Complete testing of clean installation
 
 **5.0 release candidate - code freeze**
 - Turn off all debugging functionality
