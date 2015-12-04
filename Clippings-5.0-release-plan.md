@@ -9,7 +9,7 @@
 - Clippings Manager: improvements to action buttons on source web page address bar
 - Clippings Manager: move menu options for hiding/showing of status bar, placeholder bar and source web page address bar into a new "Show/Hide" submenu of the Tools menu
 
-**5.0 beta 3**
+**5.0 beta 3 (COMPLETED)**
 - Remove usage of deprecated FUEL/STEEL library
 - Fixes to UI bugs in New Clipping dialog, extension preferences window, and Clippings Manager 
 - Complete testing of upgrade from version 4.1.2
