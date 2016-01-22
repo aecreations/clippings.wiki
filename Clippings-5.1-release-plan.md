@@ -7,5 +7,5 @@
 
 **Clippings 5.1 beta 2**
 
-- Compatibility with e10s - remove usage of CPOWs
+- Compatibility with e10s - remove usage of CPOWs and use message manager instead
 - Bug fix: Make a <textarea required="true"> think that text has been entered when a clipping is pasted into it ([issue #56](https://github.com/aecreations/clippings/issues/56))
