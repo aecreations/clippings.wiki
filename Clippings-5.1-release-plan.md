@@ -17,6 +17,6 @@
 - Fixes for high-priority bugs
 - Updated localizations
 
-**5.0 - release to web**
+**5.1 - release to web**
 
 - Fixes for any blocker bugs
