@@ -8,6 +8,7 @@
 **Clippings 5.1 beta 2 - feature freeze and UI string freeze**
 
 - Compatibility with e10s - remove usage of CPOWs and use message manager instead
+- Bug fix: Tab-modal placeholder prompts now appearing in modal dialogs instead ([issue #57](https://github.com/aecreations/clippings/issues/57))
 - Bug fix: Make a `<textarea required="true">` think that text has been entered when a clipping is pasted into it ([issue #56](https://github.com/aecreations/clippings/issues/56))
 
 
