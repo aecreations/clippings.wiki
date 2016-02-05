@@ -3,7 +3,7 @@
 - [DONE] ~~Compatibility with e10s - minimal fix using CPOWs~~
 - [DONE] ~~Bug fix: Clippings Manager: Can no longer change position of subfolder using drag and drop ([issue #55](https://github.com/aecreations/clippings/issues/55))~~
 - [DONE] ~~Clean up dead code in overlay JS code (e.g. in fxBrowserChrome.js, DOMMutationObserver code which is no longer used)~~
-- Bug fix: Make a `<textarea required="true">` think that text has been entered when a clipping is pasted into it ([issue #56](https://github.com/aecreations/clippings/issues/56))
+- [WONTFIX] ~~Bug fix: Make a `<textarea required="true">` think that text has been entered when a clipping is pasted into it ([issue #56](https://github.com/aecreations/clippings/issues/56))~~
 
 **Clippings 5.1 beta 2 - feature freeze and UI string freeze**
 
