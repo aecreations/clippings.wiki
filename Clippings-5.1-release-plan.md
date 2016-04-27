@@ -7,9 +7,8 @@
 
 **Clippings 5.1 beta 2 - feature freeze and UI string freeze**
 
-- Compatibility with e10s - remove usage of CPOWs and use message manager instead
-- Bug fix: Tab-modal placeholder prompts now appearing in modal dialogs instead ([issue #57](https://github.com/aecreations/clippings/issues/57))
-- Updated localizations for German, and Polish (if ready)
+- [DONE] ~~Compatibility with e10s - remove usage of CPOWs and use message manager instead~~
+- [WONTFIX] ~~Bug fix: Tab-modal placeholder prompts now appearing in modal dialogs instead ([issue #57](https://github.com/aecreations/clippings/issues/57))~~
 
 **5.1 release candidate - code freeze**
 
