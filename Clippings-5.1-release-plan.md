@@ -14,7 +14,7 @@
 
 - [DONE] ~~Remove tab-modal placeholder prompt option from extension prefs dialog, if on e10s~~
 - [DONE] ~~Can clippings be inserted into textbox without using the browser's paste function, if clipboard overwrite is turned on?~~
-- Turn off all debugging functionality
+- [DONE] ~~Turn off all debugging functionality~~
 - Fixes for other high-priority bugs
 - Updated localizations
 
