@@ -1,5 +1,13 @@
 A list of features and improvements being planned for upcoming releases of Clippings.
 
+**Version 6.0**
+
+- Rewrite of Clippings as a WebExtension
+- Change from RDF datasource to some other data store (e.g. MongoDB)
+
+
+**_Past Releases_**
+
 **Version 5.0**
 - [IN PROGRESS] Clippings Manager UI refresh (except toolbar icons, which is covered separately)
 - [IN PROGRESS] Make placeholders more discoverable in Clippings Manager ([issue #27](https://github.com/aecreations/clippings/issues/27))
