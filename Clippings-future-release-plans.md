@@ -25,7 +25,7 @@ A list of features and improvements being planned for upcoming releases of Clipp
 - Improved extension icon, and an improved toolbar icon that integrates with the Windows version of Firefox and Thunderbird
 
 **Future versions**
-- Refactor Firefox overlay code to work with e10s (multi-process Firefox)
+- [Clippings 5.1] ~~Refactor Firefox overlay code to work with e10s (multi-process Firefox)~~
 - Integration with Firefox Sync (subject to availability of an API)
 - Update an existing clipping from selected text ([issue #9](https://github.com/aecreations/clippings/issues/9))
 - ~~Maintenance: Rename JS function selectFolder() in new.xul to prevent misleading AMO validation warnings ([issue #11](https://github.com/aecreations/clippings/issues/11))~~
