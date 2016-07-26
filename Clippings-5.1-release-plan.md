@@ -20,4 +20,4 @@
 
 **5.1 - release to web**
 
-- Fixes for any blocker bugs
+- [DONE] ~~Updated German localization~~
