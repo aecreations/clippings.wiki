@@ -21,3 +21,10 @@
 **5.1 - release to web**
 
 - [DONE] ~~Updated German localization~~
+
+
+**5.1.2***
+
+- Display error message when attempting to paste a clipping from inside an HTML frame
+- Bug fix: Extension preferences dialog height on Mac OS X ([issue #75](https://github.com/aecreations/clippings/issues/75))
+NOTE: This release will require updated localizations.
