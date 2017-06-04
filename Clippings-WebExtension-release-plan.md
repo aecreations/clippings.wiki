@@ -27,7 +27,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 **6.0 release to web:**
 
 
-**5.5** - final XUL+XPCOM Clippings release for Firefox:
+**5.5** - final XUL+XPCOM+RDF Clippings release for Firefox:
 - Port to Pale Moon browser?
 - Export to CSV file
 - Migrate clippings to Chrome extension?
