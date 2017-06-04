@@ -11,7 +11,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 
 **6.0 pre-alpha 3:**
 - Create a clipping from clipboard contents
-- Invoke Paste Clipping popup by pressing CTRL+ALT+V or Cmd+Alt+V
+- Invoke Paste Clipping popup by pressing CTRL+ALT+V or Cmd+Option+V
 - Placeholders in clippings, and placeholder prompts when pasting a clipping
 
 **6.0 alpha 1:**
@@ -44,4 +44,4 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Port to Pale Moon browser?
 - Export to CSV file
 - Migrate clippings to Chrome extension?
-- User-facing messaging about switching to Chrome to continue using Clippings
+- User-facing messaging about switching to Chrome to continue using Clippings (display only if on Firefox)
