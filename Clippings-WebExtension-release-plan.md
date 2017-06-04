@@ -13,6 +13,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Create a clipping from clipboard contents
 - Invoke Paste Clipping popup by pressing CTRL+ALT+V or Cmd+Option+V
 - Placeholders in clippings, and placeholder prompts when pasting a clipping
+- Pre-defined placeholders
 
 **6.0 alpha 1:**
 - Support for folders
@@ -21,6 +22,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 **6.0 alpha 2:**
 - Ability to select a destination folder when creating a clipping
 - Further work on folders, including any bug fixes
+- Auto-incrementing placeholders
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
@@ -45,3 +47,13 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Export to CSV file
 - Migrate clippings to Chrome extension?
 - User-facing messaging about switching to Chrome to continue using Clippings (display only if on Firefox)
+
+**Features deferred or won't be implemented:**
+- Clippings submenus for each folder (host application restriction)
+- Label colors
+- Default placeholder values
+- Default clippings
+- Create clipping by drag 'n drop to toolbar button 
+- Import and export clippings
+- Backup clippings
+- Print shortcut keys
