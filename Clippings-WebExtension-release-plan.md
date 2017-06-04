@@ -29,3 +29,4 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 **5.5** - final XUL+XPCOM Clippings release for Firefox:
 - Port to Pale Moon browser?
 - Export to CSV file
+- Migrate clippings to Chrome extension?
