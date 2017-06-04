@@ -13,7 +13,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Create a clipping from clipboard contents
 - Invoke Paste Clipping popup by pressing CTRL+ALT+V or Cmd+Option+V
 - Placeholders in clippings, and placeholder prompts when pasting a clipping
-- Pre-defined placeholders
+- Predefined placeholders
 
 **6.0 alpha 1:**
 - Support for folders
