@@ -1,7 +1,7 @@
 Due to severe constraints on local storage and inability to use IndexedDB in a WebExtension in Firefox, Clippings will be ported to Google Chrome.
 
-6.0 pre-alpha 1:
-- Rudimentary functionality: create and paste clippings, no folders, no Clippings Manager, context menu limited to 8 items (imposed by host application)
+[DONE] ~~**6.0 pre-alpha 1:**~~
+- [DONE] ~~Rudimentary functionality: create and paste clippings, no folders, no Clippings Manager, context menu limited to 8 items (imposed by host application)~~
 
 6.0 pre-alpha 2:
 - Interim Clippings Manager: create, edit and delete clippings
