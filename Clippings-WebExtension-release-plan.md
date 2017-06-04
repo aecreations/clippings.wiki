@@ -48,7 +48,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Migrate clippings to Chrome extension?
 - User-facing messaging about switching to Chrome to continue using Clippings (display only if on Firefox)
 
-# Features deferred or won't be implemented
+## Features deferred or won't be implemented
 - Clippings submenus for each folder (host application restriction)
 - Label colors
 - Default placeholder values
