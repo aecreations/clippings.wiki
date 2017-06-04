@@ -44,3 +44,4 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Port to Pale Moon browser?
 - Export to CSV file
 - Migrate clippings to Chrome extension?
+- User-facing messaging about switching to Chrome to continue using Clippings
