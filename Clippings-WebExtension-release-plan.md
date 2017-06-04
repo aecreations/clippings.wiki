@@ -1,6 +1,19 @@
 Due to severe constraints on local storage and ability to use IndexedDB in a WebExtension in Firefox, Clippings will be ported to Google Chrome.
 
+6.0 pre-alpha 1:
+- Rudimentary functionality: create and paste clippings, no folders, no Clippings Manager, context menu limited to 8 items (imposed by host application)
+
+6.0 pre-alpha 2:
+- Interim Clippings Manager: create, edit and delete clippings
+- Paste Clipping popup UI, select clipping by auto-completing clipping name
+
+6.0 pre-alpha 3:
+- Create a clipping from clipboard contents
+- Invoke Paste Clipping popup by shortcut key CTRL+ALT+V or Cmd+Alt+V
+
 **6.0 alpha 1:**
+- Support for folders
+- Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders
 
 **6.0 alpha 2:**
 
