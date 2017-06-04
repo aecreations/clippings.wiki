@@ -31,6 +31,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
+- Bug fixes
 - Further UI styling adjustments as needed
 
 **6.0 release candidate:**
@@ -57,4 +58,4 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Import and export clippings
 - Backup clippings
 - Print shortcut keys
-- Placeholder toolbar in Clippings Manager
+- Placeholder helper toolbar in Clippings Manager
