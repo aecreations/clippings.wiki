@@ -50,9 +50,9 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 
 ## Features deferred or won't be implemented
 - Clippings submenus for each folder (host application restriction)
-- Label colors
+- Color labels
 - Default placeholder values
-- Default clippings
+- Default (prepackaged) clippings
 - Create clipping by drag 'n drop to toolbar button 
 - Import and export clippings
 - Backup clippings
