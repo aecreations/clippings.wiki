@@ -27,6 +27,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
 - Paste clipping using its shortcut key
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
+- Extension prefs UI
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
