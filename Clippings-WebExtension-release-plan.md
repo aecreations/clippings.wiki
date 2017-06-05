@@ -10,6 +10,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Paste Clipping popup UI, select clipping by auto-completing clipping name
 
 **6.0 pre-alpha 3:**
+- New Clipping popup UI - replaces temporary prompt for clipping name
 - Create a clipping from clipboard contents
 - Invoke Paste Clipping popup by pressing CTRL+ALT+V or Cmd+Option+V
 
