@@ -1,6 +1,6 @@
 Due to severe constraints on local storage and inability to use IndexedDB in a WebExtension in Firefox, Clippings will be ported to Google Chrome.
 
-**6.0 pre-alpha 1** - RELEASED:
+**6.0 pre-alpha 1** [RELEASED]:
 - [DONE] ~~Rudimentary functionality: create and paste clippings, no folders, no Clippings Manager, context menu limited to 8 items (imposed by host application)~~
 
 **6.0 pre-alpha 2:**
@@ -20,6 +20,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 **6.0 alpha 2:**
 - Ability to select a destination folder when creating a clipping
 - Further work on folders, including any bug fixes
+- Predefined placeholders
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
