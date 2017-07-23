@@ -49,6 +49,9 @@
 - Migrate datasource to temp JSON file in user's Documents folder
 - Port to Pale Moon browser?
 - Export to CSV file
+- User-facing messaging about upcoming upgrade to Clippings 6 for Firefox 57
+
+If implementing as Chrome extension:
 - Migrate clippings to Chrome extension?
 - User-facing messaging about switching to Chrome to continue using Clippings (display only if on Firefox)
 
