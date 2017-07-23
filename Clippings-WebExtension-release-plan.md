@@ -46,7 +46,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Bug fixes for showstopper issues ONLY
 
 **5.5** - final XUL+XPCOM+RDF Clippings release for Firefox:
-- Migrate datasource to temp JSON file
+- Migrate datasource to temp JSON file in user's Documents folder
 - Port to Pale Moon browser?
 - Export to CSV file
 - Migrate clippings to Chrome extension?
