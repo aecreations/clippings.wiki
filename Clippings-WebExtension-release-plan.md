@@ -19,6 +19,7 @@
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
 - Predefined placeholders
+- **Time Permitting:** Custom placeholders
 - Create a clipping from clipboard contents
 
 **6.0 alpha 2:**
