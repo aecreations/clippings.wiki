@@ -8,27 +8,28 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - [DONE] ~~Verify ability to paste HTML-formatted clippings into an HTML editor~~
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
 - Temporary Clippings Manager: create, edit and delete clippings
-- Paste Clipping popup UI, select clipping by auto-completing clipping name
+- Auto-populate Clippings submenu whenever it is displayed
 
 **6.0 pre-alpha 3:**
-- New Clipping popup UI - replaces temporary prompt for clipping name
-- Create a clipping from clipboard contents
-- Invoke Paste Clipping popup by pressing CTRL+ALT+V or Cmd+Option+V
-
-**6.0 alpha 1:**
 - Support for folders
 - Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders
-
-**6.0 alpha 2:**
+- New Clipping popup UI - replaces temporary prompt for clipping name
 - Ability to select a destination folder when creating a clipping
+
+**6.0 alpha 1:**
 - Further work on folders, including any bug fixes
 - Predefined placeholders
+- Create a clipping from clipboard contents
+
+**6.0 alpha 2:**
+- Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
+- Paste clipping using its shortcut key, and Paste Clipping popup UI
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
-- Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
-- Paste clipping using its shortcut key
+- Select clipping by auto-completing clipping name
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - Extension prefs UI
+- Clippings import from JSON file
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
@@ -45,6 +46,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 - Bug fixes for showstopper issues ONLY
 
 **5.5** - final XUL+XPCOM+RDF Clippings release for Firefox:
+- Migrate datasource to temp JSON file
 - Port to Pale Moon browser?
 - Export to CSV file
 - Migrate clippings to Chrome extension?
