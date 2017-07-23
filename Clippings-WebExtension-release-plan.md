@@ -9,6 +9,7 @@
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
 - Temporary Clippings Manager: create, edit and delete clippings
 - Auto-populate Clippings submenu whenever it is displayed
+- Test import of clippings (proof of concept, not visible to users)
 
 **6.0 pre-alpha 3:**
 - Support for folders
