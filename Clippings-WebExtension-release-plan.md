@@ -12,7 +12,7 @@ Due to severe constraints on local storage and inability to use IndexedDB in a W
 
 **6.0 pre-alpha 3:**
 - Support for folders
-- Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders
+- Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders; also, undo editing actions
 - New Clipping popup UI - replaces temporary prompt for clipping name
 - Ability to select a destination folder when creating a clipping
 
