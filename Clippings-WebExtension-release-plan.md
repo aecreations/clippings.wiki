@@ -18,9 +18,9 @@
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
+- Create a clipping from clipboard contents
 - Predefined placeholders
 - **Time Permitting:** Custom placeholders
-- Create a clipping from clipboard contents
 
 **6.0 alpha 2:**
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
@@ -59,7 +59,7 @@ If implementing as Chrome extension:
 ## Features deferred or won't be implemented
 - ~~Clippings submenus for each folder (host application restriction)~~
 - Color labels
-- Custom placeholders (deferred to future release)
+- Custom placeholders (deferred to future release if not implemented in 6.0a1 or a2)
 - Default (prepackaged) clippings
 - Create clipping by drag 'n drop to toolbar button 
 - Import and export clippings
