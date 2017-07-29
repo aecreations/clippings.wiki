@@ -7,7 +7,7 @@
 - [DONE] ~~Verify clippings creation and paste from a textbox inside a web page contained in an HTML frame~~
 - [DONE] ~~Verify ability to paste HTML-formatted clippings into an HTML editor~~
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
-- [IN PROGRESS] Temporary Clippings Manager: create, edit and delete clippings
+- [DONE] ~~Temporary Clippings Manager: edit and delete clippings~~
 - Auto-populate Clippings submenu whenever it is displayed
 - Test import of clippings (proof of concept, not visible to users)
 
