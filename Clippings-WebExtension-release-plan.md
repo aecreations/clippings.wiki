@@ -9,7 +9,7 @@
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
 - [DONE] ~~Temporary Clippings Manager: edit and delete clippings~~
 - [DONE] ~~Update Clippings context menu whenever a change to the user's clippings library is made~~
-- Test import of clippings (proof of concept, not visible to users)
+- [DONE] ~~Test import of clippings (proof of concept, not visible to users)~~
 
 **6.0 pre-alpha 3:**
 - Support for folders
