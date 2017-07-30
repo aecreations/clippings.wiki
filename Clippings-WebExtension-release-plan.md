@@ -8,7 +8,7 @@
 - [DONE] ~~Verify ability to paste HTML-formatted clippings into an HTML editor~~
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
 - [DONE] ~~Temporary Clippings Manager: edit and delete clippings~~
-- Auto-populate Clippings submenu whenever it is displayed
+- [DONE] ~~Update Clippings context menu whenever a change to the user's clippings library is made~~
 - Test import of clippings (proof of concept, not visible to users)
 
 **6.0 pre-alpha 3:**
