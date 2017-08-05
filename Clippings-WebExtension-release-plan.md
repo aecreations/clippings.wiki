@@ -29,6 +29,7 @@
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
 - Paste clipping using its shortcut key, and Paste Clipping popup UI
 - Export to RDF datasource file
+- Export to HTML
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
