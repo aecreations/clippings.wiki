@@ -3,7 +3,7 @@
 **6.0 pre-alpha 1** [RELEASED]:
 - [DONE] ~~Rudimentary functionality: create and paste clippings, no folders, no Clippings Manager, context menu limited to 8 items (imposed by host application)~~
 
-**6.0 pre-alpha 2:**
+**6.0 pre-alpha 2** [RELEASED]:
 - [DONE] ~~Verify clippings creation and paste from a textbox inside a web page contained in an HTML frame~~
 - [DONE] ~~Verify ability to paste HTML-formatted clippings into an HTML editor~~
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
@@ -16,22 +16,25 @@
 - Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders; also, undo editing actions
 - New Clipping popup UI - replaces temporary prompt for clipping name
 - Ability to select a destination folder when creating a clipping
+- Proof of concept: import of RDF datasource file
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
 - Create a clipping from clipboard contents
 - Predefined placeholders
+- Import clippings RDF datasource files
 - **Time Permitting:** Custom placeholders
 
 **6.0 alpha 2:**
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
 - Paste clipping using its shortcut key, and Paste Clipping popup UI
+- Export to RDF datasource file
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - Extension prefs UI
-- Clippings import from JSON file
+- Clippings import and export from/to JSON file
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
