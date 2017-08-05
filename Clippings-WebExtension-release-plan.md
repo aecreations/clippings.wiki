@@ -20,6 +20,7 @@
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
+- Clippings Manager toolbar
 - Create a clipping from clipboard contents
 - Predefined placeholders
 - Import clippings RDF datasource files
@@ -34,6 +35,7 @@
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
+- Store user prefs in `storage.sync`
 - Extension prefs UI
 - Clippings import and export from/to JSON file
 - Restore clippings from RDF datasource or JSON file
