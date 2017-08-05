@@ -36,6 +36,7 @@
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - Extension prefs UI
 - Clippings import and export from/to JSON file
+- Restore clippings from RDF datasource or JSON file
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
@@ -67,6 +68,5 @@ If implementing as Chrome extension:
 - Custom placeholders (deferred to future release if not implemented in 6.0a1 or a2)
 - Default (prepackaged) clippings
 - Create clipping by drag 'n drop to toolbar button 
-- Import and export clippings
 - Backup clippings
 - Print shortcut keys
