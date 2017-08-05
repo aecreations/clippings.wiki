@@ -16,7 +16,7 @@
 - Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders; also, undo editing actions
 - New Clipping popup UI - replaces temporary prompt for clipping name
 - Ability to select a destination folder when creating a clipping
-- Proof of concept: import of RDF datasource file
+- Proof of concept: import of RDF datasource file using [rdflib.js](https://github.com/linkeddata/rdflib.js)
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
