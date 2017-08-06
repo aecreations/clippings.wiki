@@ -1,9 +1,9 @@
 ~~Due to severe constraints on local storage and inability to use IndexedDB in a WebExtension in Firefox, Clippings will be ported to Google Chrome.~~  This is confirmed to be resolved as of Firefox 54.0.
 
-**6.0 pre-alpha 1** [RELEASED]:
+**6.0 pre-alpha 1** - DONE:
 - [DONE] ~~Rudimentary functionality: create and paste clippings, no folders, no Clippings Manager, context menu limited to 8 items (imposed by host application)~~
 
-**6.0 pre-alpha 2** [RELEASED]:
+**6.0 pre-alpha 2** - DONE:
 - [DONE] ~~Verify clippings creation and paste from a textbox inside a web page contained in an HTML frame~~
 - [DONE] ~~Verify ability to paste HTML-formatted clippings into an HTML editor~~
 - [DONE] ~~Make Clippings cross-browser compatible (Firefox and Chrome)~~
