@@ -47,6 +47,7 @@
 
 **6.0 release candidate:**
 - Localize Clippings in languages other than English
+- Turn off console logging for non-debug mode
 - Complete testing of Clippings on other OS platforms, and fix any platform-specific bugs
 - Fixes for any showstopper bugs
 - Cosmetic bug fixes
