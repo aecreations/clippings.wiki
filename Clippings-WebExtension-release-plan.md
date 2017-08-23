@@ -13,29 +13,32 @@
 
 **6.0 pre-alpha 3:**
 - Support for folders
-- Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders; also, undo editing actions
-- New Clipping popup UI - replaces temporary prompt for clipping name
+- Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders via drag 'n drop
+- New Clipping sidebar UI - replaces temporary prompt on Google Chrome for clipping name
 - Ability to select a destination folder when creating a clipping
 - Proof of concept: import of RDF datasource file using [rdflib.js](https://github.com/linkeddata/rdflib.js)
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
-- Clippings Manager toolbar
-- Create a clipping from clipboard contents
+- Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
+- Paste clipping using its shortcut key, and Paste Clipping popup UI
 - Predefined placeholders
 - Import clippings RDF datasource files
 - **Time Permitting:** Custom placeholders
 
 **6.0 alpha 2:**
-- Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
-- Paste clipping using its shortcut key, and Paste Clipping popup UI
+- Clippings Manager: Undo and redo
+- Clippings Manager: New clipping from clipboard
+- Clippings Manager: Move clippings and folders via Move To dialog
+- Clippings Manager: Toolbar styling, including toolbar button icons
 - Export to RDF datasource file
 - Export to HTML
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
-- Store user prefs in `storage.sync`
+- Clippings Manager: Find clippings and folders
+- [WON'T DO] ~~Store user prefs in `storage.sync`~~
 - Extension prefs UI
 - Clippings import and export from/to JSON file
 - Restore clippings from RDF datasource or JSON file
