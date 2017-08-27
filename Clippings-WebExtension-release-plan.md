@@ -13,7 +13,7 @@
 
 **6.0 pre-alpha 3:**
 - [DONE] ~~Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders via drag 'n drop~~
-- New Clipping sidebar UI - replaces temporary prompt on Google Chrome for clipping name
+- New Clipping dialog (detached panel) - replaces temporary prompt on Google Chrome for clipping name
 - Ability to select a destination folder when creating a clipping
 - Proof of concept: import of RDF datasource file using [rdflib.js](https://github.com/linkeddata/rdflib.js)
 
