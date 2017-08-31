@@ -16,7 +16,7 @@
 - New Clipping dialog (detached panel) - replaces temporary prompt on Google Chrome for clipping name
 - Ability to select a destination folder when creating a clipping
 - [DONE] ~~Proof of concept: import of JSON data~~
-- Proof of concept: import of RDF datasource file using [rdflib.js](https://github.com/linkeddata/rdflib.js)
+- Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
