@@ -20,7 +20,7 @@
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
-- Remember to sanitize names and content of new clippings
+- Sanitize names and text content of new clippings and folders
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
 - Paste clipping using its shortcut key, and Paste Clipping popup UI
 - Predefined placeholders
