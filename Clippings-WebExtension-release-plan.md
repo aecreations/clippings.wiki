@@ -14,13 +14,13 @@
 **6.0 pre-alpha 3:**
 - [DONE] ~~Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders via drag 'n drop~~
 - [DONE] ~~New Clipping dialog (popup) - replaces temporary prompt on Google Chrome for clipping name~~
-- Ability to select a destination folder when creating a clipping
+- [DONE] ~~Ability to select a destination folder when creating a clipping~~
 - [DONE] ~~Proof of concept: import of JSON data~~
 - Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
-- Sanitize names and text content of new clippings and folders
+- New Clipping dialog: create subfolder
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
 - Paste clipping using its shortcut key, and Paste Clipping popup UI
 - Predefined placeholders
@@ -29,7 +29,7 @@
 
 **6.0 alpha 2:**
 - Clippings Manager: Undo and redo
-- Clippings Manager: New clipping from clipboard
+- Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Export to RDF datasource file
