@@ -25,7 +25,7 @@
 - Predefined placeholders
 - Import clippings RDF datasource files
 - Clippings Manager: Import dialog
-- Clippings Manager: Preliminary UI refresh
+- Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 - **Time Permitting:** Custom placeholders
 
