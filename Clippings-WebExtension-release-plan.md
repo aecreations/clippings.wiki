@@ -16,11 +16,10 @@
 - [DONE] ~~New Clipping dialog (popup) - replaces temporary prompt on Google Chrome for clipping name~~
 - [DONE] ~~Ability to select a destination folder when creating a clipping~~
 - [DONE] ~~Proof of concept: import of JSON data~~
-- Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)
+- [DONE] ~~Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)~~
 
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
-- New Clipping dialog: create subfolder
 - Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager
 - Paste clipping using its shortcut key, and Paste Clipping popup UI
 - Predefined placeholders
@@ -28,7 +27,7 @@
 - **Time Permitting:** Custom placeholders
 
 **6.0 alpha 2:**
-- Clippings Manager: Undo and redo
+- Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
 - Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
@@ -39,6 +38,7 @@
 - Select clipping by auto-completing clipping name
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - Clippings Manager: Find clippings and folders
+- New Clipping dialog: create subfolder
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 - Extension prefs UI
 - Clippings import and export from/to JSON file
