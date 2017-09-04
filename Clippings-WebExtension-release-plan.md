@@ -31,6 +31,7 @@
 - **Time Permitting:** Custom placeholders
 
 **6.0 alpha 2:**
+- Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
 - Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Move clippings and folders via Move To dialog
@@ -40,7 +41,6 @@
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
-- Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - Clippings Manager: Find clippings and folders
 - New Clipping dialog: create subfolder
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
