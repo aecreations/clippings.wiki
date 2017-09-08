@@ -26,7 +26,6 @@
 - Import clippings RDF datasource files
 - Clippings Manager: Import dialog
 - Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
-- Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 - **Time Permitting:** Custom placeholders
 
 **6.0 alpha 2:**
@@ -38,6 +37,7 @@
 - Export to RDF datasource file
 - Export to HTML
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
+- Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
