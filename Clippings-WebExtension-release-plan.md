@@ -21,7 +21,7 @@
 **6.0 alpha 1:**
 - Further work on folders, including any bug fixes
 - [DONE] ~~Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager~~
-- Paste clipping using its shortcut key, and Paste Clipping popup UI
+- [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
 - Predefined placeholders
 - Import clippings RDF datasource files
 - Clippings Manager: Import dialog
