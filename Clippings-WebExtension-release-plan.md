@@ -36,7 +36,6 @@
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - [WON'T DO] ~~Export to RDF datasource file~~
-- Export to HTML
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 
@@ -48,6 +47,7 @@
 - Extension prefs UI
 - Clippings import and export from/to JSON file
 - Restore clippings from RDF datasource or JSON file
+- **Time Permitting:** Export to HTML
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
