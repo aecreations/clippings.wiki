@@ -35,7 +35,7 @@
 - Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
-- Export to RDF datasource file
+- ~~Export to RDF datasource file~~
 - Export to HTML
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
@@ -67,7 +67,7 @@
 **5.5** - final XUL+XPCOM+RDF Clippings release for Firefox:
 - Migrate datasource to temp JSON file in user's Documents folder
 - Port to Pale Moon browser?
-- Export to CSV file
+- Export to JSON and CSV formats
 - User-facing messaging about upcoming upgrade to Clippings 6 for Firefox 57
 
 If implementing as Chrome extension:
