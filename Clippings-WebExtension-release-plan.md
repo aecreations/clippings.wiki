@@ -22,7 +22,7 @@
 - Further work on folders, including any bug fixes
 - [DONE] ~~Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager~~
 - [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
-- [IN PROGRESS] Predefined and auto-incrementing placeholders
+- [DONE] ~~Predefined and auto-incrementing placeholders~~
 - Set label of a clipping to empty string when creating it (preparation for future work to support labels)
 - Import clippings RDF datasource files
 - Clippings Manager: Import dialog
