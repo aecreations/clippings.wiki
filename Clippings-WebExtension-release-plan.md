@@ -19,14 +19,14 @@
 - [DONE] ~~Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)~~
 
 **6.0 alpha 1:**
-- Further work on folders, including any bug fixes
+- [IN PROGRESS] Further work on folders, including any bug fixes
 - [DONE] ~~Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager~~
 - [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
 - [DONE] ~~Predefined and auto-incrementing placeholders~~
 - [DONE] ~~Set label of a clipping to empty string when creating it; do the same for source URLs (preparation for future work to support labels and source URLs)~~
 - Import clippings RDF datasource files
 - Clippings Manager: Import dialog
-- Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
+- [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
 - **Time Permitting:** Custom placeholders
 
 **6.0 alpha 2:**
