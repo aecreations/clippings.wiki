@@ -37,6 +37,7 @@
 - Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
+- Clippings Manager: Further styling of tree list, options bar and status bar
 - [WON'T DO] ~~Export to RDF datasource file~~
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
