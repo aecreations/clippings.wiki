@@ -47,7 +47,7 @@
 - Clippings Manager: Find clippings and folders
 - New Clipping dialog: create subfolder
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
-- Extension prefs UI
+- Finish extension prefs UI, and style using extension.css
 - Clippings import and export from/to JSON file
 - Restore clippings from RDF datasource or JSON file
 - **Time Permitting:** Export to HTML
