@@ -48,7 +48,7 @@
 - New Clipping dialog: create subfolder
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 - Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
-- Clippings import and export from/to JSON file
+- Export to JSON file
 - Restore clippings from RDF datasource or JSON file
 - **Time Permitting:** Export to HTML
 
