@@ -24,8 +24,9 @@
 - [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
 - [DONE] ~~Predefined and auto-incrementing placeholders~~
 - [DONE] ~~Set label of a clipping to empty string when creating it; do the same for source URLs (preparation for future work to support labels and source URLs)~~
-- Import clippings RDF datasource files
+- [DONE] Import clippings RDF datasource files
 - Clippings Manager: Import dialog
+- When importing clippings, prompt user if they want to replace shortcut keys, or keep existing key assignments
 - [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
 - **Time Permitting:** Custom placeholders
 
