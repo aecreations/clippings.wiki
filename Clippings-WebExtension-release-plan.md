@@ -28,7 +28,8 @@
 - Clippings Manager: Import dialog
 - When importing clippings, prompt user if they want to replace shortcut keys, or keep existing key assignments
 - [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
-- **Time Permitting:** Custom placeholders
+- Default extension pref values saved in local storage (preparation for extension prefs UI)
+- [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
 
 **6.0 alpha 2:**
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
@@ -39,6 +40,7 @@
 - [WON'T DO] ~~Export to RDF datasource file~~
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
+- Basic extension prefs UI
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Select clipping by auto-completing clipping name
