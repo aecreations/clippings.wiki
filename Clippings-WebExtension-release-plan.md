@@ -26,7 +26,7 @@
 - [DONE] ~~Set label of a clipping to empty string when creating it; do the same for source URLs (preparation for future work to support labels and source URLs)~~
 - [DONE] ~~Import clippings RDF datasource files~~
 - Clippings Manager: Import dialog
-- When importing clippings, prompt user if they want to replace shortcut keys, or keep existing key assignments
+- Checkbox option in Import dialog to replace shortcut keys
 - [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
 - Default extension pref values saved in local storage (preparation for extension prefs UI)
 - [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
