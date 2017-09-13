@@ -40,8 +40,6 @@
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Further styling of tree list, options bar and status bar
 - [WON'T DO] ~~Export to RDF datasource file~~
-- New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
-- Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 - Basic extension prefs UI
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
@@ -52,6 +50,8 @@
 - Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
 - Export to JSON file
 - Restore clippings from RDF datasource or JSON file
+- New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
+- Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 - **Time Permitting:** Export to HTML
 
 **6.0 beta 2** - feature freeze and localization freeze:
