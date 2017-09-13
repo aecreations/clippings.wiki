@@ -29,13 +29,13 @@
 - Checkbox option in Import dialog to replace shortcut keys
 - [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
 - Default extension pref values saved in local storage (preparation for extension prefs UI)
+- Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
 
 **6.0 alpha 2:**
 - Clippings Manager: Edit the source URL of a clipping
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
-- Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Further styling of tree list, options bar and status bar
