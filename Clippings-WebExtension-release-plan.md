@@ -30,7 +30,7 @@
 - [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
 - Default extension pref values saved in local storage (preparation for extension prefs UI)
 - Clippings Manager: New clipping from clipboard (sanitize name and text content)
-- Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
+- [IN PROGRESS] Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
 - [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
 
 **6.0 alpha 2:**
