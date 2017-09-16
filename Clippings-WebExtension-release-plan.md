@@ -18,7 +18,7 @@
 - [DONE] ~~Proof of concept: import of JSON data~~
 - [DONE] ~~Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)~~
 
-**6.0 alpha 1-pre:***
+**6.0 alpha 1-pre:**
 - [DONE] ~~Further work on folders, including any bug fixes~~
 - [DONE] ~~Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager~~
 - [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
