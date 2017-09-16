@@ -30,7 +30,7 @@
 - [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
 
 **6.0 alpha 1:**
-- Bug fix: Clipping or folder name sometimes overwritten with previously-selected clipping or folder ([issue #93](https://github.com/aecreations/clippings/issues/93))
+- Bug fix: Clipping or folder name sometimes overwritten with name of previously-selected clipping or folder ([issue #93](https://github.com/aecreations/clippings/issues/93))
 - Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Import dialog
 - Checkbox option in Import dialog to replace shortcut keys
