@@ -36,6 +36,7 @@
 - Checkbox option in Import dialog to replace shortcut keys
 - Clippings Manager: Open in popup window, not browser tab
 - Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it
+- Block user from attempting to create a clipping from a web page that hasn't finished loading
 - Default extension pref values saved in local storage (preparation for extension prefs UI)
 
 **6.0 alpha 2:**
