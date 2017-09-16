@@ -18,20 +18,25 @@
 - [DONE] ~~Proof of concept: import of JSON data~~
 - [DONE] ~~Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)~~
 
-**6.0 alpha 1:**
-- [IN PROGRESS] Further work on folders, including any bug fixes
+**6.0 alpha 1-pre:***
+- [DONE] ~~Further work on folders, including any bug fixes~~
 - [DONE] ~~Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager~~
 - [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
 - [DONE] ~~Predefined and auto-incrementing placeholders~~
 - [DONE] ~~Set label of a clipping to empty string when creating it; do the same for source URLs (preparation for future work to support labels and source URLs)~~
 - [DONE] ~~Import clippings RDF datasource files~~
+- [DONE] ~~Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes~~
+- [DONE] ~~Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager~~
+- [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
+
+**6.0 alpha 1:**
+- Bug fix: Clipping or folder name sometimes overwritten with previously-selected clipping or folder
+- Clippings Manager: New clipping from clipboard (sanitize name and text content)
 - Clippings Manager: Import dialog
 - Checkbox option in Import dialog to replace shortcut keys
-- [IN PROGRESS] Clippings Manager: Preliminary UI refresh - use extension.css and style the clippings tree and the 2 textboxes
+- Clippings Manager: Open in popup window, not browser tab
+- Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it
 - Default extension pref values saved in local storage (preparation for extension prefs UI)
-- Clippings Manager: New clipping from clipboard (sanitize name and text content)
-- [IN PROGRESS] Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager
-- [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
 
 **6.0 alpha 2:**
 - Clippings Manager: Edit the source URL of a clipping
