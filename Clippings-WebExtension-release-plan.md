@@ -35,7 +35,7 @@
 - [DONE] ~~Allow user to create a clipping from a web page without selecting textbox contents first~~
 - Clippings Manager: Import dialog
 - Checkbox option in Import dialog to replace shortcut keys
-- Clippings Manager: Open in popup window, not browser tab
+- [IN PROGRESS] Clippings Manager: Open in popup window, not browser tab
 - [IN PROGRESS] When opening Clippings Manager window ~~or New Clipping dialog~~, check if same window already opened elsewhere
 - [DONE] ~~Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it~~
 - [DONE] ~~Show error message when user attempts to create a clipping from a web page that hasn't finished loading~~
