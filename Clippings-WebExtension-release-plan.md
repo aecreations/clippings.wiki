@@ -36,8 +36,9 @@
 - Clippings Manager: Import dialog
 - Checkbox option in Import dialog to replace shortcut keys
 - Clippings Manager: Open in popup window, not browser tab
+- When opening Clippings Manager window or New Clipping dialog, check if same window already opened elsewhere
 - [DONE] ~~Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it~~
-- Block user from attempting to create a clipping from a web page that hasn't finished loading
+- [DONE] ~~Show error message when user attempts to create a clipping from a web page that hasn't finished loading~~
 - Default extension pref values saved in local storage (preparation for extension prefs UI)
 
 **6.0 alpha 2:**
