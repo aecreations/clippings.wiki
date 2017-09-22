@@ -33,8 +33,8 @@
 - [DONE/FIXED] ~~Bug fix: Clipping or folder name sometimes overwritten with name of previously-selected clipping or folder ([issue #93](https://github.com/aecreations/clippings/issues/93))~~
 - [WON'T DO] ~~Clippings Manager: New clipping from clipboard (sanitize name and text content)~~
 - [DONE] ~~Allow user to create a clipping from a web page without selecting textbox contents first~~
-- Clippings Manager: Import dialog
-- Checkbox option in Import dialog to replace shortcut keys
+- [DONE] ~~Clippings Manager: Import dialog~~
+- [IN PROGRESS] Checkbox option in Import dialog to replace shortcut keys
 - [DONE] ~~Clippings Manager: Open in popup window, not browser tab~~
 - [DONE] ~~When opening Clippings Manager window or New Clipping dialog, check if same window already opened elsewhere~~
 - [DONE] ~~Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it~~
