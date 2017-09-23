@@ -34,7 +34,7 @@
 - [WON'T DO] ~~Clippings Manager: New clipping from clipboard (sanitize name and text content)~~
 - [DONE] ~~Allow user to create a clipping from a web page without selecting textbox contents first~~
 - [DONE] ~~Clippings Manager: Import dialog~~
-- [IN PROGRESS] Checkbox option in Import dialog to replace shortcut keys
+- [DONE] ~~Checkbox option in Import dialog to replace shortcut keys~~
 - [DONE] ~~Clippings Manager: Open in popup window, not browser tab~~
 - [DONE] ~~When opening Clippings Manager window or New Clipping dialog, check if same window already opened elsewhere~~
 - [DONE] ~~Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it~~
