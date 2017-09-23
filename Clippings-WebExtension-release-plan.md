@@ -48,6 +48,8 @@
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Further styling of tree list, options bar and status bar
+- Clippings Manager: Set color label for a clipping
+- New Clipping dialog: Set color label for a clipping
 - [WON'T DO] ~~Export to RDF datasource file~~
 - Basic extension prefs UI
 
