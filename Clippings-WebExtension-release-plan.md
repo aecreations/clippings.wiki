@@ -43,23 +43,23 @@
 - [IN PROGRESS] Default extension pref values saved in local storage (preparation for extension prefs UI)
 
 **6.0 alpha 2:**
+- Select clipping by auto-completing clipping name
 - Clippings Manager: Edit the source URL of a clipping
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
-- Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Toolbar styling, including toolbar button icons
-- Clippings Manager: Further styling of tree list, options bar and status bar
+- Clippings Manager: Further styling of tree list; also, add option to hide option bar and status bar
 - Clippings Manager: Set color label for a clipping
 - New Clipping dialog: Set color label for a clipping
+- Export to JSON file
 - [WON'T DO] ~~Export to RDF datasource file~~
 - Basic extension prefs UI
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
-- Select clipping by auto-completing clipping name
 - Clippings Manager: Find clippings and folders
+- Clippings Manager: Move clippings and folders via Move To dialog
 - New Clipping dialog: create subfolder
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 - Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
-- Export to JSON file
 - Restore clippings from RDF datasource or JSON file
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
