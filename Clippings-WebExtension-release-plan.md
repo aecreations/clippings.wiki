@@ -40,7 +40,7 @@
 - [DONE] ~~Clippings Manager: Styling of source URL and status bar; open source URL in new browser window when clicking it~~
 - [DONE] ~~Show error message when user attempts to create a clipping from a web page that hasn't finished loading~~
 - [DONE] ~~Clippings Manager: Display the label of the selected clipping, if it has one~~
-- [IN PROGRESS] Default extension pref values saved in local storage (preparation for extension prefs UI)
+- [DONE] ~~Default extension pref values saved in local storage (preparation for extension prefs UI)~~
 
 **6.0 alpha 2:**
 - Select clipping by auto-completing clipping name
