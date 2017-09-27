@@ -29,4 +29,4 @@ You can import your existing clippings data into Clippings/wx via Clippings Mana
 
 **Help and Support**
 
-Due to limited time and resources, help and support for Clippings/wx alpha and beta releases is minimal; if you find yourself requiring substantial help using it, then you probably should stick to using the [latest stable release](https://addons.mozilla.org/en-US/firefox/addon/clippings/).
+Due to limited time and resources, help and support for Clippings/wx alpha and beta releases is minimal.  If you find yourself requiring substantial help using it, then you should stick to using the [latest stable release](https://addons.mozilla.org/en-US/firefox/addon/clippings/).
