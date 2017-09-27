@@ -23,7 +23,7 @@ When installed as a temporary add-on, Clippings/wx can be installed simultaneous
 
 **Things You Should Know About**
 
-Much of the basic functionality of Clippings 5.x has been ported to Clippings/wx, but there are still some gaps.  Examples include missing icons for clippings and folders in the context submenu, no prompts for custom placeholder values, and inability to export clippings.  Some of these missing features will be added in later releases, while other features may be deferred indefinitely, due to constraints imposed on WebExtensions.
+Much of the basic functionality of Clippings 5.x has been ported to Clippings/wx, but there are still some gaps.  Examples include missing icons for clippings and folders in the context submenu, no prompts for custom placeholder values, no user-configurable extension preferences, and inability to export clippings.  Some of these missing features will be added in later releases, while other features may be deferred indefinitely, due to constraints imposed on WebExtensions.
 
 Before reporting a bug, please search the list of known bugs/issues, filtering by the label `WebExtension` to check if it has already been reported.  [List of bugs/issues can be found here](https://github.com/aecreations/clippings/issues?q=is%3Aissue+is%3Aopen+label%3AWebExtension).
 
