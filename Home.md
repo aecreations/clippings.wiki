@@ -10,7 +10,7 @@ Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/e
 
 ### Clippings/wx alpha 1 - now available
 
-This alpha release is targeted towards testers and early adopters eager to try out the WebExtension of Clippings.  *It is being released for testing purposes only, and should _not_ be relied upon for day-to-day use.*
+This alpha release is targeted towards testers and early adopters eager to try out the WebExtension of Clippings.  **It is being released for testing purposes only, and should _not_ be relied upon for day-to-day use.**
 
 **How to install:**
 1. Download the zip or tar archive from here: [releases/6.0a1](https://github.com/aecreations/clippings/releases/tag/releases%2F6.0a1)
