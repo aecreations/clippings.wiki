@@ -10,7 +10,7 @@ Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/e
 
 ### Clippings/wx 6.0 alpha 1 - now available
 
-This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  **It is being released for testing purposes only, and should _not_ be relied upon for day-to-day use.**
+This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  _It is being released for testing purposes only, and should **not** be relied upon for day-to-day use._
 
 Requires **Firefox 56 or newer**.  Firefox 56 beta releases are also supported.
 
