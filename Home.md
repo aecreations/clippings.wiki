@@ -27,6 +27,6 @@ Before reporting a bug, please search the list of known bugs/issues, filtering b
 
 You can import your existing clippings data into Clippings/wx via Clippings Manager.  The current RDF data source file format is supported, so you can use the clippings that is exported from your existing Clippings 5.x installation.  Clippings/wx introduces a simpler JSON file format, and it will be the default file format for exchanging clippings data.
 
-###Help and Support
+### Help and Support
 
 Due to limited time and resources, help and support for Clippings/wx alpha and beta releases is minimal; if you find yourself requiring substantial help using it, then you probably should stick to using the [latest stable release](https://addons.mozilla.org/en-US/firefox/addon/clippings/).
