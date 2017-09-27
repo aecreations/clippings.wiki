@@ -1,1 +1,2 @@
-Welcome to the clippings wiki!
+Clippings - save frequently-entered text for pasting later 
+
