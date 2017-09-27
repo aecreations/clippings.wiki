@@ -25,4 +25,4 @@ Much of the basic functionality of Clippings 5.x has been ported over to Clippin
 
 Before reporting a bug, please search the list of known bugs/issues, filtering by the label `WebExtension` to check if it has already been reported.  [List of bugs/issues can be found here](https://github.com/aecreations/clippings/issues?q=is%3Aissue+is%3Aopen+label%3AWebExtension).
 
-You can import your existing clippings data into Clippings/wx from Clippings Manager.  The current RDF data source file format is supported, so you can use the clippings that is exported from your existing Clippings 5.x installation.  Clippings/wx introduces a simpler JSON file format, and it will be the default file format for exchanging clippings data.
+You can import your existing clippings data into Clippings/wx via Clippings Manager.  The current RDF data source file format is supported, so you can use the clippings that is exported from your existing Clippings 5.x installation.  Clippings/wx introduces a simpler JSON file format, and it will be the default file format for exchanging clippings data.
