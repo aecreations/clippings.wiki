@@ -11,14 +11,14 @@
 - [DONE] ~~Update Clippings context menu whenever a change to the user's clippings library is made~~
 - [DONE] ~~Test import of clippings (proof of concept, not visible to users)~~
 
-**6.0 pre-alpha 3:**
+**6.0 pre-alpha 3** - DONE:
 - [DONE] ~~Rewritten Clippings Manager UI, with ability to create, edit and delete folders, and organize clippings into folders via drag 'n drop~~
 - [DONE] ~~New Clipping dialog (popup) - replaces temporary prompt on Google Chrome for clipping name~~
 - [DONE] ~~Ability to select a destination folder when creating a clipping~~
 - [DONE] ~~Proof of concept: import of JSON data~~
 - [DONE] ~~Proof of concept: import of RDF datasource file (MIME type "application/rdf+xml") using [rdflib.js](https://github.com/linkeddata/rdflib.js)~~
 
-**6.0 alpha 1-pre:**
+**6.0 alpha 1-pre** - DONE:
 - [DONE] ~~Further work on folders, including any bug fixes~~
 - [DONE] ~~Set shortcut key of a clipping on creation, and modify shortcut key in Clippings Manager~~
 - [DONE] ~~Paste clipping using its shortcut key, and Paste Clipping popup UI (no shortcut key help, no checking first if cursor in web page textbox or HTML editor)~~
@@ -29,7 +29,7 @@
 - [DONE] ~~Save the source URL of a clipping, and go to source URL of clipping from Clippings Manager~~
 - [WON'T DO] ~~**Time Permitting:** Custom placeholders~~
 
-**6.0 alpha 1:**
+**6.0 alpha 1** - Released to Testing
 - [DONE/FIXED] ~~Bug fix: Clipping or folder name sometimes overwritten with name of previously-selected clipping or folder ([issue #93](https://github.com/aecreations/clippings/issues/93))~~
 - [WON'T DO] ~~Clippings Manager: New clipping from clipboard (sanitize name and text content)~~
 - [DONE] ~~Allow user to create a clipping from a web page without selecting textbox contents first~~
