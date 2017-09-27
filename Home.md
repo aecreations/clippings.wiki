@@ -4,6 +4,15 @@ Saves and manages frequently-entered text for later pasting into web page forms 
 
 Learn more and install the Firefox/Thunderbird extension from the [AE Creations website](http://aecreations.sourceforge.net/clippings/) or at the [Mozilla Add-ons page](https://addons.mozilla.org/en-US/firefox/addon/clippings/).
 
-## Clippings/wx
+## News
 
 Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which will remove support for them entirely beginning in Firefox 57, scheduled for release in November 2017.  The legacy XUL+XPCOM extension will remain compatible with Mozilla Thunderbird for the foreseeable future, as it is not switching over to WebExtensions.
+
+### Clippings/wx alpha 1 - now available
+
+This alpha release is targeted towards testers and early adopters eager to try out the WebExtension of Clippings.  *It is being released for testing purposes only, and should _not_ be relied upon for day-to-day use.*
+
+**How to install:**
+1. Download the zip or tar archive from here: [releases/6.0a1](https://github.com/aecreations/clippings/releases/tag/releases%2F6.0a1)
+2. Extract the files to a folder on your system, e.g. `Documents/clippings-wx`
+3. Start Firefox, and then install Clippings/wx as a temporary add-on, by following the instructions here: [Temporary installation in Firefox (Mozilla MDN Web Docs)](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Temporary_Installation_in_Firefox)
