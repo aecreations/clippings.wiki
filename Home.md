@@ -12,7 +12,7 @@ Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/e
 
 This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  _It is being released for testing purposes only, and should **not** be relied upon for day-to-day use._
 
-Requires **Firefox 56 or newer**.  Firefox 56 beta releases are also supported.
+**Requires Firefox 56 or newer**.  Firefox 56 beta releases are also supported.
 
 **How to install:**
 1. Download the zip or tar archive from here: [releases/6.0a1](https://github.com/aecreations/clippings/releases/tag/releases%2F6.0a1)
