@@ -27,6 +27,8 @@ Much of the basic functionality of Clippings 5.x has been ported to Clippings/wx
 
 You can import your existing clippings data into Clippings/wx via Clippings Manager.  The current RDF/XML file format is supported, so you can use the clippings that is exported from your existing Clippings 5.x installation.  Clippings/wx introduces a simpler JSON file format, and it will be the default file format for exchanging clippings data.
 
+The shortcut key prefix has changed -- it is now ALT+SHIFT+Y.
+
 **Help and Support**
 
 Due to limited time and resources, help and support for Clippings/wx alpha and beta releases is minimal.  If you find yourself requiring substantial help to use it, then you should stick to the [latest stable release](https://addons.mozilla.org/en-US/firefox/addon/clippings/).
