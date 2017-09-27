@@ -18,3 +18,8 @@ This alpha release is targeted towards testers and early adopters eager to try o
 3. Start Firefox, and then install Clippings/wx as a temporary add-on, by following the instructions here: [Temporary installation in Firefox (Mozilla MDN Web Docs)](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Temporary_Installation_in_Firefox)
 
 NOTE: When installed as a temporary add-on, Clippings/wx can be installed simultaneously with a stable release version of Clippings (e.g. version 5.1.2).
+
+**Things You Should Know About**
+Much of the basic functionality of Clippings 5.x has been ported over to Clippings/wx, but there are still some gaps.  Examples include missing icons for clippings and folders in the context submenu, no prompts for custom placeholder values, and inability to export clippings.  Some will be addressed in later releases, while other features may be deferred indefinitely, due to constraints imposed on WebExtensions.
+
+You can import your existing clippings data into Clippings/wx from Clippings Manager.  The current RDF data source format is supported, so you can use the clippings that is exported from your existing Clippings 5.x installation.  While the legacy RDF format will continue to be supported, a newer and simpler JSON format is now supported, and will be the default file format for exchanging clippings data.
