@@ -43,7 +43,6 @@
 - [DONE] ~~Default extension pref values saved in local storage (preparation for extension prefs UI)~~
 
 **6.0 alpha 2:**
-- Select clipping by auto-completing clipping name
 - Clippings Manager: Edit the source URL of a clipping
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
 - Clippings Manager: Toolbar styling, including toolbar button icons
@@ -53,6 +52,7 @@
 - Export to JSON file
 - [WON'T DO] ~~Export to RDF datasource file~~
 - Basic extension prefs UI
+- Select clipping by auto-completing clipping name
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Clippings Manager: Find clippings and folders
