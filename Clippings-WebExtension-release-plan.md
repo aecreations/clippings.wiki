@@ -93,7 +93,7 @@ If implementing as Chrome extension:
 ## Features deferred or won't be implemented
 - ~~Clippings submenus for each folder (host application restriction)~~
 - New From Clipboard in Clippings Manager (remember to sanitize name and text content)
-- Color labels
+- ~~Color labels~~
 - Custom placeholders (deferred to future release if not implemented in 6.0a1 or a2)
 - Default (prepackaged) clippings
 - Create clipping by drag 'n drop to toolbar button 
