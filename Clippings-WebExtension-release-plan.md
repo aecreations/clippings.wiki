@@ -80,15 +80,11 @@
 **6.0 release to web:**
 - Bug fixes for showstopper issues ONLY
 
-**5.5** - final XUL+XPCOM+RDF Clippings release for Firefox:
-- Migrate datasource to temp JSON file in user's Documents folder
-- Port to Pale Moon browser?
-- Export to JSON and CSV formats
-- User-facing messaging about upcoming upgrade to Clippings 6 for Firefox 57
+**5.5** - final XUL+XPCOM+RDF Clippings release for Firefox - RELEASED:
+- [WON'T DO] ~Port to Pale Moon browser?~
+- [DONE] ~Export to JSON and CSV formats~
+- [DONE] ~User-facing messaging about upcoming upgrade to Clippings 6 for Firefox 57~
 
-If implementing as Chrome extension:
-- Migrate clippings to Chrome extension?
-- User-facing messaging about switching to Chrome to continue using Clippings (display only if on Firefox)
 
 ## Features deferred or won't be implemented
 - ~~Clippings submenus for each folder (host application restriction)~~
