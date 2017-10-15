@@ -51,7 +51,7 @@
 - Select clipping by auto-completing clipping name
 - [WON'T DO] ~~Export to RDF datasource file~~
 
-**6.0 alpha 3**
+**6.0 alpha 3:**
 - Clippings Manager: Set color label for a clipping
 - New Clipping dialog: Set color label for a clipping
 - Clippings Manager: Move clippings and folders via Move To dialog
