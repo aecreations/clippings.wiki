@@ -43,7 +43,7 @@
 - [DONE] ~~Default extension pref values saved in local storage (preparation for extension prefs UI)~~
 
 **6.0 alpha 2:**
-- Clippings Manager: Edit the source URL of a clipping
+- [DONE] ~~Clippings Manager: Edit the source URL of a clipping~~
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Further styling of tree list; also, add option to hide option bar and status bar
