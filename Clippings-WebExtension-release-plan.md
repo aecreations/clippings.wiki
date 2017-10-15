@@ -45,18 +45,21 @@
 **6.0 alpha 2:**
 - [DONE] ~~Clippings Manager: Edit the source URL of a clipping~~
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
-- Clippings Manager: Toolbar styling, including toolbar button icons
-- Clippings Manager: Further styling of tree list; also, add option to hide option bar and status bar
-- Clippings Manager: Set color label for a clipping
-- New Clipping dialog: Set color label for a clipping
+- Clippings Manager: Further styling of tree list
 - Export to JSON file
-- [WON'T DO] ~~Export to RDF datasource file~~
 - Basic extension prefs UI
 - Select clipping by auto-completing clipping name
+- [WON'T DO] ~~Export to RDF datasource file~~
+
+**6.0 alpha 3**
+- Clippings Manager: Set color label for a clipping
+- New Clipping dialog: Set color label for a clipping
+- Clippings Manager: Move clippings and folders via Move To dialog
+- Clippings Manager: Find clippings and folders
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
-- Clippings Manager: Find clippings and folders
-- Clippings Manager: Move clippings and folders via Move To dialog
+- Clippings Manager: Toolbar styling, including toolbar button icons
+- Clippings Manager: Add option to hide option bar and status bar
 - New Clipping dialog: create subfolder
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 - Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
