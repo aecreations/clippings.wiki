@@ -54,8 +54,6 @@
 **6.0 alpha 3:**
 - Clippings Manager: Find clippings and folders
 - Clippings Manager: Move clippings and folders via Move To dialog
-- Clippings Manager: Set color label for a clipping
-- New Clipping dialog: Set color label for a clipping
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Clippings Manager: Toolbar styling, including toolbar button icons
@@ -72,6 +70,7 @@
 - All UI strings localizable
 - Bug fixes
 - Further UI styling adjustments as needed
+- **Time permitting** - color labels
 
 **6.0 release candidate:**
 - Localize Clippings in languages other than English
