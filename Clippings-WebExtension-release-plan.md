@@ -45,7 +45,7 @@
 **6.0 alpha 2:**
 - [DONE] ~~Clippings Manager: Edit the source URL of a clipping~~
 - Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
-- Clippings Manager: Further styling of tree list
+- [DONE] ~~Clippings Manager: Further styling of tree list~~
 - Export to JSON file
 - Basic extension prefs UI
 - Select clipping by auto-completing clipping name
