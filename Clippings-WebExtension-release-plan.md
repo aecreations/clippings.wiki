@@ -47,7 +47,7 @@
 - [DONE] Clippings Manager: Undo and redo - moving and deleting clippings/folders
 - [DONE] ~~Clippings Manager: Further styling of tree list~~
 - Export to JSON file
-- [DONE] Basic extension prefs UI
+- [DONE] ~~Basic extension prefs UI~~
 - Select clipping by auto-completing clipping name
 - [WON'T DO] ~~Export to RDF datasource file~~
 
