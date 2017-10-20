@@ -44,10 +44,10 @@
 
 **6.0 alpha 2:**
 - [DONE] ~~Clippings Manager: Edit the source URL of a clipping~~
-- [IN PROGRESS] Clippings Manager: Undo and redo - highest priority actions: moving and deleting clippings/folders
+- [DONE] Clippings Manager: Undo and redo - moving and deleting clippings/folders
 - [DONE] ~~Clippings Manager: Further styling of tree list~~
 - Export to JSON file
-- Basic extension prefs UI
+- [IN PROGRESS] Basic extension prefs UI
 - Select clipping by auto-completing clipping name
 - [WON'T DO] ~~Export to RDF datasource file~~
 
