@@ -48,7 +48,7 @@
 - [DONE] ~~Clippings Manager: Further styling of tree list~~
 - [DONE] ~~Export to JSON file~~
 - [DONE] ~~Basic extension prefs UI~~
-- Select clipping by auto-completing clipping name
+- [DONE] ~~Select clipping by auto-completing clipping name~~
 - [WON'T DO] ~~Export to RDF datasource file~~
 
 **6.0 alpha 3:**
