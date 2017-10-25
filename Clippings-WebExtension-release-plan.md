@@ -42,9 +42,9 @@
 - [DONE] ~~Clippings Manager: Display the label of the selected clipping, if it has one~~
 - [DONE] ~~Default extension pref values saved in local storage (preparation for extension prefs UI)~~
 
-**6.0 alpha 2:**
+**6.0 alpha 2** - Released to Testing
 - [DONE] ~~Clippings Manager: Edit the source URL of a clipping~~
-- [DONE] Clippings Manager: Undo and redo - moving and deleting clippings/folders
+- [DONE] ~~Clippings Manager: Undo and redo - moving and deleting clippings/folders~~
 - [DONE] ~~Clippings Manager: Further styling of tree list~~
 - [DONE] ~~Export to JSON file~~
 - [DONE] ~~Basic extension prefs UI~~
