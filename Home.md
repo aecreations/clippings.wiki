@@ -8,7 +8,7 @@ Learn more and install the Firefox/Thunderbird extension from the [AE Creations 
 
 Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which will remove support for legacy XUL+XPCOM extensions beginning in Firefox 57, [scheduled for release in November 2017](https://wiki.mozilla.org/RapidRelease/Calendar).  The legacy XUL+XPCOM extension will remain compatible with Mozilla Thunderbird for the foreseeable future, as it is not switching over to WebExtensions.
 
-### Clippings/wx 6.0 alpha 1 - now available
+### Clippings/wx 6.0 alpha 2 - now available
 
 This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  _It is being released for testing purposes only, and should **not** be relied upon for day-to-day use._
 
@@ -23,11 +23,11 @@ When installed as a temporary add-on, Clippings/wx can be installed simultaneous
 
 **Things You Should Know About**
 
-Much of the basic functionality of Clippings 5.x has been ported to Clippings/wx, but there are still some gaps.  Examples include missing icons for clippings and folders in the context submenu, no prompts for custom placeholder values, no user-configurable extension preferences, and inability to export clippings.  Some of these missing features will be added in later releases, while other features may be deferred indefinitely, due to constraints imposed on WebExtensions.
+Much of the basic functionality of Clippings 5.x has been ported to Clippings/wx, but there are still some gaps.  Examples include missing icons for clippings and folders in the context submenu, no prompts for custom placeholder values, and inability to set color labels.  Some of these missing features will be added in later releases, while other features may be deferred indefinitely, due to constraints imposed on WebExtensions.
 
 You can import your existing clippings data into Clippings/wx via Clippings Manager.  The current RDF/XML file format is supported, so you can use the clippings that is exported from your existing Clippings 5.x installation.  Clippings/wx introduces a simpler JSON file format, and it will be the default file format for exchanging clippings data.
 
-The shortcut key prefix has changed -- it is now ALT+SHIFT+Y.
+The shortcut key prefix has changed -- it is now **ALT+SHIFT+Y**.
 
 **Help and Support**
 
