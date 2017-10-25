@@ -19,7 +19,7 @@ Requires Firefox 56 or newer.
 2. Extract the files to a folder on your system, e.g. `Documents/clippings-wx`
 3. Start Firefox, and then install Clippings/wx as a temporary add-on, by following the instructions here: [Temporary installation in Firefox (Mozilla MDN Web Docs)](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Temporary_Installation_in_Firefox)
 
-When installed as a temporary add-on, Clippings/wx can be installed simultaneously alongside a stable release version of Clippings (e.g. version 5.5.1).
+When installed as a temporary add-on, Clippings/wx can be installed simultaneously alongside a stable release version of Clippings (e.g. version 5.5.2).
 
 **Things You Should Know About**
 
