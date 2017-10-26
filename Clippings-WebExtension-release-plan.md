@@ -55,6 +55,7 @@
 - Clippings Manager: Find clippings and folders
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Export dialog
+- Improvements to pasting by clipping name autocomplete
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Clippings Manager: Toolbar styling, including toolbar button icons
