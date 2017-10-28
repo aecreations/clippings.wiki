@@ -52,7 +52,7 @@
 - [WON'T DO] ~~Export to RDF datasource file~~
 
 **6.0 alpha 3:**
-- [IN PROGRESS] Clippings Manager: Find clippings and folders
+- [DONE] ~~Clippings Manager: Find clippings and folders~~
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Export dialog
 - Improvements to pasting by clipping name autocomplete
