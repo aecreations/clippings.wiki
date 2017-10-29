@@ -54,8 +54,8 @@
 **6.0 alpha 3:**
 - [DONE] ~~Clippings Manager: Find clippings and folders~~
 - Clippings Manager: Move clippings and folders via Move To dialog
-- Clippings Manager: Export dialog
-- Improvements to pasting by clipping name autocomplete
+- [IN PROGRESS] Clippings Manager: Export dialog
+- [DONE] ~~Improvements to pasting by clipping name autocomplete~~
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - First-run UI after upgrading from Clippings 5.5.x or older
