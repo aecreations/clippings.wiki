@@ -53,27 +53,28 @@
 
 **6.0 alpha 3:**
 - [DONE] ~~Clippings Manager: Find clippings and folders~~
-- Clippings Manager: Move clippings and folders via Move To dialog
 - [IN PROGRESS] Clippings Manager: Export dialog
+- Clippings Manager: Export to HTML
+- Clippings Manager: Undo new clipping and folder
 - [DONE] ~~Improvements to pasting by clipping name autocomplete~~
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - First-run UI after upgrading from Clippings 5.5.x or older
-- Clippings Manager: Toolbar styling, including toolbar button icons
-- Clippings Manager: Add option to hide option bar and status bar
-- New Clipping dialog: create subfolder
-- [WON'T DO] ~~Store user prefs in `storage.sync`~~
-- Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
-- Restore clippings from RDF datasource or JSON file
-- New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - Context menu icons (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
-- **Time Permitting:** Export to HTML
+- Clippings Manager: Toolbar styling, including toolbar button icons
+- Clippings Manager: Move clippings and folders via Move To dialog
+- Clippings Manager: Add option to hide option bar and status bar
+- New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
+- New Clipping dialog: create subfolder
+- Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
+- Restore clippings from JSON file ~~or RDF datasource file~~
+- **Time permitting** - color labels
+- [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
 - Bug fixes
 - Further UI styling adjustments as needed
-- **Time permitting** - color labels
 
 **6.0 release candidate:**
 - Localize Clippings in languages other than English
