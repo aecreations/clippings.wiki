@@ -68,13 +68,13 @@
 - New Clipping dialog: create subfolder
 - Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
 - Restore clippings from JSON file ~~or RDF datasource file~~
-- **Time permitting** - color labels
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - All UI strings localizable
 - Bug fixes
 - Further UI styling adjustments as needed
+- **Time permitting** - color labels
 
 **6.0 release candidate:**
 - Localize Clippings in languages other than English
