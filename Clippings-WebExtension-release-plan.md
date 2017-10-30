@@ -55,7 +55,7 @@
 - [DONE] ~~Clippings Manager: Find clippings and folders~~
 - [DONE] ~~Clippings Manager: Export dialog~~
 - Clippings Manager: Export to HTML
-- [IN PROGRESS] Clippings Manager: Undo new clipping and folder creation
+- [DONE] ~~Clippings Manager: Undo new clipping and folder creation~~
 - [DONE] ~~Improvements to pasting by clipping name autocomplete~~
 
 **6.0 beta 1** - first Development Channel release on Mozilla Add-ons:
