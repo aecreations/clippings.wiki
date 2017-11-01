@@ -54,7 +54,7 @@
 **6.0 alpha 3:**
 - [DONE] ~~Clippings Manager: Find clippings and folders~~
 - [DONE] ~~Clippings Manager: Export dialog~~
-- [IN PROGRESS] Clippings Manager: Export to HTML
+- [DEFERRED] ~~Clippings Manager: Export to HTML~~
 - [DONE] ~~Clippings Manager: Undo new clipping and folder creation~~
 - [DONE] ~~Improvements to pasting by clipping name autocomplete~~
 
@@ -64,6 +64,7 @@
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Add option to hide option bar and status bar
+- Clippings Manager: Export to HTML
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - New Clipping dialog: create subfolder
 - Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
