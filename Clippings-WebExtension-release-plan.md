@@ -59,7 +59,7 @@
 - [DONE] ~~Improvements to pasting by clipping name autocomplete~~
 
 **6.0 alpha 4:**
-- [DONE] First-run UI after upgrading from Clippings 5.5.x or older
+- [DONE] ~~First-run UI after upgrading from Clippings 5.5.x or older~~
 - Test upgrade from 5.5.2rc1 -> 6.0a4
 
 **6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
