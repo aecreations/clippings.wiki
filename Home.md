@@ -12,6 +12,8 @@ Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/e
 
 This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  _It is being released for testing purposes only, and should **not** be relied upon for day-to-day use._
 
+Alpha 4 includes the post-upgrade functionality that is enabled on first run after upgrading from a previous release of Clippings (5.5.2 or older).  To allow testing of the upgrade, this release is being made available on the [Mozilla Add-ons site](https://addons.mozilla.org/en-US/firefox/addon/clippings/versions/beta).  It can also be installed as a temporary add-on as described below.
+
 Requires Firefox 56 or newer.
 
 **How To Install**
