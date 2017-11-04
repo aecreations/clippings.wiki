@@ -8,14 +8,14 @@ Learn more and install the Firefox/Thunderbird extension from the [AE Creations 
 
 Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which will remove support for legacy XUL+XPCOM extensions beginning in Firefox 57, [scheduled for release in November 2017](https://wiki.mozilla.org/RapidRelease/Calendar).  The legacy XUL+XPCOM extension will remain compatible with Mozilla Thunderbird for the foreseeable future, as it is not switching over to WebExtensions.
 
-### Clippings/wx 6.0 alpha 3 - now available
+### Clippings/wx 6.0 alpha 4 - now available
 
 This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  _It is being released for testing purposes only, and should **not** be relied upon for day-to-day use._
 
 Requires Firefox 56 or newer.
 
 **How To Install**
-1. Download the zip or tar archive [from here](https://github.com/aecreations/clippings/releases/tag/6.0a3)
+1. Download the zip or tar archive [from here](https://github.com/aecreations/clippings/releases/tag/6.0a4)
 2. Extract the files to a folder on your system, e.g. `Documents/clippings-wx`
 3. Start Firefox, and then install Clippings/wx as a temporary add-on, by following the instructions here: [Temporary installation in Firefox (Mozilla MDN Web Docs)](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Temporary_Installation_in_Firefox). Locate the Clippings/wx WebExtension files under the `wx-src` subfolder.
 
