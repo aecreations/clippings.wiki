@@ -65,6 +65,7 @@
 **6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
 - Context menu icons, with colored icons for clippings with labels (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
 - Clippings Manager: Toolbar styling, including toolbar button icons
+- Clippings Manager: Add option to remove all source URLs
 - Clippings Manager: Move clippings and folders via Move To dialog
 - Clippings Manager: Add option to hide option bar and status bar
 - Clippings Manager: Export to HTML
