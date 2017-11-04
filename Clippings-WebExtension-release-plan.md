@@ -51,7 +51,7 @@
 - [DONE] ~~Select clipping by auto-completing clipping name~~
 - [WON'T DO] ~~Export to RDF datasource file~~
 
-**6.0 alpha 3:**
+**6.0 alpha 3** - Released to Testing
 - [DONE] ~~Clippings Manager: Find clippings and folders~~
 - [DONE] ~~Clippings Manager: Export dialog~~
 - [DEFERRED] ~~Clippings Manager: Export to HTML~~
