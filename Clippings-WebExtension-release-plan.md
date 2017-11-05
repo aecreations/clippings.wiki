@@ -60,10 +60,10 @@
 
 **6.0 alpha 4:**
 - [DONE] ~~First-run UI after upgrading from Clippings 5.5.x or older~~
-- Test upgrade from 5.5.2rc1 -> 6.0a4
+- **[FAILED]** Test upgrade from 5.5.2rc1 -> 6.0a4
 
 **6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
-- Context menu icons, with colored icons for clippings with labels (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)
+- [DONE] ~~Context menu icons, with colored icons for clippings with labels (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)~~
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Add option to remove all source URLs
 - Clippings Manager: Move clippings and folders via Move To dialog
