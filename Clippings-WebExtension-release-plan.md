@@ -63,7 +63,7 @@
 - **[FAILED]** Test upgrade from 5.5.2rc1 -> 6.0a4
 
 **6.0 alpha 5:**
-- Welcome page to be displayed on first-run for all users after install or upgrade to Clippings 6
+- Welcome page to be displayed on first-run for all users after install or upgrade to Clippings 6 (resolution to [issue #119](https://github.com/aecreations/clippings/issues/119)
 - [DONE] ~~Context menu icons, with colored icons for clippings with labels (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)~~
 - [DONE] ~~Partial work on restyling Clippings Manager - source URL bar~~
 
