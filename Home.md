@@ -8,11 +8,11 @@ Learn more and install the Firefox/Thunderbird extension from the [AE Creations 
 
 Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which will remove support for legacy XUL+XPCOM extensions beginning in Firefox 57, [scheduled for release in November 2017](https://wiki.mozilla.org/RapidRelease/Calendar).  The legacy XUL+XPCOM extension will remain compatible with Mozilla Thunderbird for the foreseeable future, as it is not switching over to WebExtensions.
 
-### Clippings/wx 6.0 alpha 4 - now available
+### Clippings/wx 6.0 alpha 5 - now available
 
 This alpha release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings.  _It is being released for testing purposes only, and should **not** be relied upon for day-to-day use._
 
-Alpha 4 includes the post-upgrade functionality that is enabled on first run after upgrading from a previous release of Clippings (5.5.2 or older).  To allow testing of the upgrade, this release is being made available on the [Mozilla Add-ons site](https://addons.mozilla.org/en-US/firefox/addon/clippings/versions/beta).  It can also be installed as a temporary add-on as described below.
+Alpha 5 changes the post-upgrade page that was introduced in alpha 4 and makes it a general first-run page, targeted to current _and_ new users.  To allow testing of the upgrade scenario, this release is being made available on the [Mozilla Add-ons site](https://addons.mozilla.org/en-US/firefox/addon/clippings/versions/beta).  It can also be installed as a temporary add-on as described below.
 
 Requires Firefox 56 or newer.
 
