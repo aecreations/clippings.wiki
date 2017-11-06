@@ -62,8 +62,12 @@
 - [DONE] ~~First-run UI after upgrading from Clippings 5.5.x or older~~
 - **[FAILED]** Test upgrade from 5.5.2rc1 -> 6.0a4
 
-**6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
+**6.0 alpha 5:**
+- Welcome page to be displayed on first-run for all users after install or upgrade to Clippings 6
 - [DONE] ~~Context menu icons, with colored icons for clippings with labels (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)~~
+- [DONE] ~~Partial work on restyling Clippings Manager - source URL bar~~
+
+**6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
 - Clippings Manager: Toolbar styling, including toolbar button icons
 - Clippings Manager: Add option to remove all source URLs
 - Clippings Manager: Move clippings and folders via Move To dialog
