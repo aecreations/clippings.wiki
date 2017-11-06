@@ -58,7 +58,7 @@
 - [DONE] ~~Clippings Manager: Undo new clipping and folder creation~~
 - [DONE] ~~Improvements to pasting by clipping name autocomplete~~
 
-**6.0 alpha 4:**
+**6.0 alpha 4** - Released to Testing
 - [DONE] ~~First-run UI after upgrading from Clippings 5.5.x or older~~
 - **[FAILED]** Test upgrade from 5.5.2rc1 -> 6.0a4
 
