@@ -73,7 +73,7 @@
 - Clippings Manager: Move clippings and folders via Move To dialog
 - New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
 - [DONE - but needs further work] ~~New Clipping dialog: create subfolder~~
-- Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css
+- [DONE] ~~Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css~~
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **6.0 beta 2** - feature freeze and localization freeze:
