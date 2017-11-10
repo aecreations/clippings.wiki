@@ -67,7 +67,7 @@
 - [DONE] ~~Context menu icons, with colored icons for clippings with labels (requires Firefox 56, see https://bugzilla.mozilla.org/show_bug.cgi?id=1321544)~~
 - [DONE] ~~Partial work on restyling Clippings Manager - source URL bar~~
 
-**6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
+**6.0 beta 1** - first official Development Channel release on Mozilla Add-ons - Released to Testing
 - [DONE - but needs further work] ~~Clippings Manager: Toolbar styling, including toolbar button icons~~
 - [DONE] ~~Clippings Manager: Add option to remove all source URLs~~
 - [DONE] ~~Clippings Manager: Move clippings and folders via Move To dialog~~
