@@ -81,10 +81,10 @@
 - Clippings Manager: Export to HTML
 - Clippings Manager: Add option to hide option bar and status bar
 - Restore clippings from JSON file ~~or RDF datasource file~~
-- **Time permitting** - undo clipping/folder rename, and clipping content edits
-- All UI strings localizable
 - Bug fixes
 - Further UI styling adjustments as needed
+
+- **Time permitting** - undo clipping/folder rename, and clipping content edits
 - **Time permitting** - color labels
 
 **6.0 release candidate:**
@@ -106,7 +106,7 @@
 ## Features deferred or won't be implemented
 - ~~Clippings submenus for each folder (host application restriction)~~
 - New From Clipboard in Clippings Manager (remember to sanitize name and text content)
-- ~~Color labels~~
+- All UI strings localizable
 - Custom placeholders (deferred to future release if not implemented in 6.0a1 or a2)
 - Default (prepackaged) clippings
 - Create clipping by drag 'n drop to toolbar button 
