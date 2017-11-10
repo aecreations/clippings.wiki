@@ -70,13 +70,14 @@
 **6.0 beta 1** - first official Development Channel release on Mozilla Add-ons:
 - [DONE - but needs further work] ~~Clippings Manager: Toolbar styling, including toolbar button icons~~
 - [DONE] ~~Clippings Manager: Add option to remove all source URLs~~
-- Clippings Manager: Move clippings and folders via Move To dialog
-- New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field
+- [DONE] ~~Clippings Manager: Move clippings and folders via Move To dialog~~
+- [DONE] ~~New Clipping dialog: Further UI styling, and add tooltip help for shortcut key field~~
 - [DONE - but needs further work] ~~New Clipping dialog: create subfolder~~
 - [DONE] ~~Finish extension prefs UI as per [issue #91](https://github.com/aecreations/clippings/issues/91), and style it using extension.css~~
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **6.0 beta 2** - feature freeze and localization freeze:
+- Clippings Manager: Add ability in Move To dialog to copy instead of move
 - Clippings Manager: Export to HTML
 - Clippings Manager: Add option to hide option bar and status bar
 - Restore clippings from JSON file ~~or RDF datasource file~~
