@@ -8,7 +8,7 @@ Learn more and install the Firefox/Thunderbird extension from the [AE Creations 
 
 Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which will remove support for legacy XUL+XPCOM extensions beginning in Firefox 57, [scheduled for release in November 2017](https://wiki.mozilla.org/RapidRelease/Calendar).  The legacy XUL+XPCOM extension will remain compatible with Mozilla Thunderbird for the foreseeable future, as it is not switching over to WebExtensions.
 
-### Clippings/wx 6.0 beta 1 - now available
+### Clippings 6.0 beta 1 - now available
 
 This beta release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings. 
 
