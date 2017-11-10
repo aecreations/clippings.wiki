@@ -83,18 +83,17 @@
 - Restore clippings from JSON file ~~or RDF datasource file~~
 - Bug fixes
 - Further UI styling adjustments as needed
-
 - **Time permitting** - undo clipping/folder rename, and clipping content edits
 - **Time permitting** - color labels
 
-**6.0 release candidate:**
+**6.0 - release candidate:**
 - Localize Clippings in languages other than English
 - Turn off console logging for non-debug mode
 - Complete testing of Clippings on other OS platforms, and fix any platform-specific bugs
 - Fixes for any showstopper bugs
 - Cosmetic bug fixes
 
-**6.0 release to web:**
+**6.0 - release to web:**
 - Bug fixes for showstopper issues ONLY
 
 **5.5** - final XUL+XPCOM+RDF Clippings release for Firefox - RELEASED:
