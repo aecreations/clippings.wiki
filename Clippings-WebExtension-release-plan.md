@@ -111,3 +111,4 @@
 - Create clipping by drag 'n drop to toolbar button 
 - Backup clippings
 - Print shortcut keys
+- Add clipping contents to clipboard when pasting ("Don't overwrite clipboard when pasting" turned off in previous versions)
