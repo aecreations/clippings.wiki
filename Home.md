@@ -12,5 +12,5 @@ Clippings is being rewritten as a [WebExtension](https://developer.mozilla.org/e
 
 This beta release is targeted towards testers and early adopters eager to try out the WebExtension version of Clippings. 
 
-More information and installation instructions can be found on [the AE Creations blog](http://aecreations.blogspot.ca/2017/11/clippings-60-beta-1-released.html).
+More information and installation instructions can be found on [the AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings+beta+webextensions).
 
