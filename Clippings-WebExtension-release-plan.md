@@ -77,7 +77,7 @@
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **6.0 beta 2** - feature freeze and localization freeze:
-- Clippings Manager: Add ability in Move To dialog to copy instead of move
+- [DONE] ~~Clippings Manager: Add ability in Move To dialog to copy instead of move~~
 - Clippings Manager: Export to HTML
 - Clippings Manager: Add option to hide option bar and status bar
 - Restore clippings from JSON file ~~or RDF datasource file~~
