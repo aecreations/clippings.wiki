@@ -78,11 +78,11 @@
 
 **6.0 beta 2** - feature freeze and localization freeze:
 - [DONE] ~~Clippings Manager: Add ability in Move To dialog to copy instead of move~~
-- Clippings Manager: Export to HTML
-- Clippings Manager: Add option to hide option bar and status bar
+- [DONE] ~~Clippings Manager: Export to HTML~~
+- [DONE] ~~Clippings Manager: Add option to hide option bar and status bar~~
 - Restore clippings from JSON file ~~or RDF datasource file~~
 - Bug fixes
-- Further UI styling adjustments as needed
+- [DONE] ~~Further UI styling adjustments as needed~~
 - **Time permitting** - undo clipping/folder rename, and clipping content edits
 - **Time permitting** - color labels
 
