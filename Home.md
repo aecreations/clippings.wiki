@@ -10,5 +10,5 @@ Clippings has been rewritten as a [WebExtension](https://developer.mozilla.org/e
 
 ### Clippings 6.0.1 - now available
 
-More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings+webextensions).  Users of Firefox ESR 52.x and Thunderbird should install Clippings 5.5.x.
+More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings+webextensions).  Users of Firefox ESR 52.x and Thunderbird should install [Clippings 5.5.x](http://aecreations.sourceforge.net/clippings/changelog.php).
 
