@@ -10,8 +10,8 @@ DOMPurify 1.0.3:
 https://github.com/cure53/DOMPurify/blob/1.0.3/dist/purify.min.js
 
 Fancytree 2.23.0:
-https://github.com/mar10/fancytree/blob/v2.23.0/dist/jquery.fancytree-all-deps.min.js
-https://github.com/mar10/fancytree/blob/v2.23.0/dist/skin-win8/ui.fancytree.min.css
+https://github.com/mar10/fancytree/blob/v2.28.1/dist/jquery.fancytree-all-deps.min.js
+https://github.com/mar10/fancytree/blob/v2.28.1/dist/skin-win8/ui.fancytree.min.css
 
 jQuery 3.2.1:
 https://code.jquery.com/jquery-3.2.1.min.js
