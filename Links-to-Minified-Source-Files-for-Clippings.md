@@ -9,9 +9,9 @@ https://github.com/dfahlander/Dexie.js/blob/v2.0.2/addons/Dexie.Observable/dist/
 DOMPurify 1.0.3:
 https://github.com/cure53/DOMPurify/blob/1.0.3/dist/purify.min.js
 
-Fancytree 2.28.1:
-https://github.com/mar10/fancytree/blob/v2.28.1/dist/jquery.fancytree-all-deps.min.js
-https://github.com/mar10/fancytree/blob/v2.28.1/dist/skin-win8/ui.fancytree.min.css
+Fancytree 2.29.1:
+https://github.com/mar10/fancytree/blob/v2.29.1/dist/jquery.fancytree-all-deps.min.js
+https://github.com/mar10/fancytree/blob/v2.29.1/dist/skin-win8/ui.fancytree.min.css
 
 jQuery 3.2.1:
 https://code.jquery.com/jquery-3.2.1.min.js
