@@ -1,6 +1,6 @@
 Actions that should NOT be permitted on the "Synced Clippings" folder:
 
-1. Move or delete (but should be allowed if Sync Clippings is turned off)
+1. Delete or move/copy (but should be allowed if Sync Clippings is turned off)
 2. Renaming
 3. Exporting to JSON or CSV (but HTML export should be allowed)
 
