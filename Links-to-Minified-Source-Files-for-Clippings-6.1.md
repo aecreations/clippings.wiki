@@ -1,10 +1,10 @@
 Links to Minified Source Files for Clippings
 
-Dexie 2.0.2:
-https://github.com/dfahlander/Dexie.js/blob/v2.0.2/dist/dexie.min.js
+Dexie 2.0.4:
+https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
 
 Dexie-observable 1.0.0-beta.4 (Dexie add-on):
-https://github.com/dfahlander/Dexie.js/blob/v2.0.2/addons/Dexie.Observable/dist/dexie-observable.min.js
+https://github.com/dfahlander/Dexie.js/blob/v2.0.4/addons/Dexie.Observable/dist/dexie-observable.min.js
 
 DOMPurify 1.0.3:
 https://github.com/cure53/DOMPurify/blob/1.0.3/dist/purify.min.js
