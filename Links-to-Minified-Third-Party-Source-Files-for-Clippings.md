@@ -1,4 +1,4 @@
-Links to Minified Source Files for Clippings
+Links to Minified Third-Party Source Files for Clippings
 
 Dexie 2.0.4:
 https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
