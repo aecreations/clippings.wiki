@@ -10,7 +10,7 @@ Do you want Clippings in your language?  Go to the [Clippings project on Crowdin
 
 Clippings has been rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which removed support for legacy XUL+XPCOM extensions beginning in Firefox 57 (released in November 2017).  The legacy XUL+XPCOM extension will remain compatible with Mozilla Thunderbird for the foreseeable future.
 
-### Clippings 6.1 - Now Available
+### Clippings 6.1.2 - Now Available
 
 More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings+webextensions) or the [AE Creations website](http://aecreations.sourceforge.net/clippings/install.php).
 
