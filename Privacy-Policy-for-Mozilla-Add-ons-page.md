@@ -1,6 +1,6 @@
 Clippings collects web page text that you select for the purpose of giving you the ability to paste it later into web page forms.  As a user, you have full control over what data you want to save, and you have the ability to add, modify or delete it.
 
-The data that is saved by Clippings is stored in a database located in your Firefox profile folder; it is isolated to Clippings, and is therefore NOT accessible by other add-ons or by Firefox itself.  The creator of Clippings does NOT have the ability to access or view the data you save to Clippings at any time.
+The data that is saved by Clippings is stored in a database located in your Firefox profile folder.  The creator of Clippings does NOT have the ability to access or view the data you save to Clippings at any time.
 
 Your Clippings data is NEVER sent to any third party service, and ABSOLUTELY NONE of your data you choose to save in Clippings is shared for marketing, statistical analysis, user surveillance or any other purpose.
 
