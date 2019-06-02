@@ -6,12 +6,12 @@ https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
 Dexie-observable 1.0.0-beta.4 (Dexie add-on):
 https://github.com/dfahlander/Dexie.js/blob/v2.0.4/addons/Dexie.Observable/dist/dexie-observable.min.js
 
-DOMPurify 1.0.8:
-https://github.com/cure53/DOMPurify/blob/1.0.8/dist/purify.min.js
+DOMPurify 1.0.10:
+https://github.com/cure53/DOMPurify/blob/1.0.10/dist/purify.min.js
 
-Fancytree 2.30.1:
-https://github.com/mar10/fancytree/blob/v2.30.1/dist/jquery.fancytree-all-deps.min.js
-https://github.com/mar10/fancytree/blob/v2.30.1/dist/skin-win8/ui.fancytree.min.css
+Fancytree 2.30.2:
+https://github.com/mar10/fancytree/blob/v2.30.2/dist/jquery.fancytree-all-deps.min.js
+https://github.com/mar10/fancytree/blob/v2.30.2/dist/skin-win8/ui.fancytree.min.css
 
 jQuery 3.4.1:
 https://code.jquery.com/jquery-3.4.1.min.js
