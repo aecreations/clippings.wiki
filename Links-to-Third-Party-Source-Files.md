@@ -1,5 +1,8 @@
 Links to Third-Party Source Files
 
+Datediff:
+https://gist.githubusercontent.com/remino/1563963/raw/0e2774ceade2ab31ef001b50d82a1f1fb9df1b66/datediff.js
+
 Dexie 2.0.4:
 https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
 
