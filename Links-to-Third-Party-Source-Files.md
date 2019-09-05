@@ -10,9 +10,6 @@ Fancytree 2.30.2:
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/jquery.fancytree-all-deps.min.js
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/skin-win8/ui.fancytree.min.css
 
-HTML-Internationalization (i18n.js):
-https://github.com/erosman/HTML-Internationalization/blob/master/internationalization.js
-
 jQuery 3.4.1:
 https://code.jquery.com/jquery-3.4.1.min.js
 
