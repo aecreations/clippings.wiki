@@ -25,5 +25,5 @@ https://github.com/moment/moment/blob/2.24.0/min/moment.min.js
 rdflib.js 0.16.2:
 https://github.com/linkeddata/rdflib.js/blob/v0.16.2/dist/rdflib.js
 
-simpledrag:
-https://github.com/lingtalfi/simpledrag/blob/d09fcbfe63ab7f30b79f6818e4a6eca672b7a5b8/simpledrag.js
+simpledrag 2.2.0:
+https://github.com/lingtalfi/simpledrag/blob/2.2.0/simpledrag.js
