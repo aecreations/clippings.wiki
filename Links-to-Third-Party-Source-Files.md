@@ -3,14 +3,14 @@ Links to Third-Party Source Files
 Dexie 2.0.4:
 https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
 
-DOMPurify 2.0.8:
+DOMPurify 2.0.11:
 https://github.com/cure53/DOMPurify/blob/2.0.11/dist/purify.min.js
 
 Fancytree 2.30.2:
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/jquery.fancytree-all-deps.min.js
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/skin-win8/ui.fancytree.min.css
 
-jQuery 3.4.1:
+jQuery 3.5.1:
 https://code.jquery.com/jquery-3.5.1.min.js
 
 jQuery contextMenu 2.6.3:
