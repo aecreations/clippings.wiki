@@ -4,14 +4,14 @@ Dexie 2.0.4:
 https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
 
 DOMPurify 2.0.8:
-https://github.com/cure53/DOMPurify/blob/2.0.8/dist/purify.min.js
+https://github.com/cure53/DOMPurify/blob/2.0.11/dist/purify.min.js
 
 Fancytree 2.30.2:
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/jquery.fancytree-all-deps.min.js
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/skin-win8/ui.fancytree.min.css
 
 jQuery 3.4.1:
-https://code.jquery.com/jquery-3.4.1.min.js
+https://code.jquery.com/jquery-3.5.1.min.js
 
 jQuery contextMenu 2.6.3:
 https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.contextMenu.min.js
