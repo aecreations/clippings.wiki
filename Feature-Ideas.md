@@ -4,3 +4,4 @@
 - User should be able to turn on or off Popular and Recent Clippings from extension preferences.  If both are turned off, Clippings submenu should appear as before.
 - In Clippings Manager, make the notification bars (for can't undo, can't redo, no source web page address, etc.) automatically fade out after 5 seconds.
 - In Clippings Manager, get rid of the confirmation message box for the Remove Source Web Addresses action.  Also, make this action undoable.
+- Show shortcut key of a clipping in a tooltip when hovering over a clipping in the Clippings menu.  Tooltip example text: `Shortcut key: ALT+SHIFT+Y, z`.
