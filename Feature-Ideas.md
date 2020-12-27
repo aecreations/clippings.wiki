@@ -1,3 +1,5 @@
+To Do: Put these into their own issue tickets.
+
 - Popular clippings in Clippings submenu. Should be configurable to show the clippings that are most frequently used on the current web page ("Popular in Current Page"), or "Across All Pages".   User should be able to control how many popular clippings to display; options between 1-10 clippings, default 5.
 - Recently-used clippings in Clippings submenu. User should be able to control how many recent clippings to display; options between 1-10 clippings, default 5.
 - If the above are implemented, add an "All Clippings" submenu that will show all the user's clippings and folders.  The "New From Selection" and "Organize Clippings" submenu items should continue to appear in the root submenu.
