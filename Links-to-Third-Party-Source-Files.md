@@ -10,8 +10,8 @@ Fancytree 2.30.2:
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/jquery.fancytree-all-deps.min.js
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/skin-win8/ui.fancytree.min.css
 
-jQuery 3.5.1:
-https://code.jquery.com/jquery-3.5.1.min.js
+jQuery 3.6.0:
+https://code.jquery.com/jquery-3.6.0.min.js
 
 jQuery contextMenu 2.6.3:
 https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.contextMenu.min.js
