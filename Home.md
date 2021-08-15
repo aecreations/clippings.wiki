@@ -10,7 +10,7 @@ Do you want Clippings in your language?  Go to the [Clippings project on Crowdin
 
 ### Clippings 6.3 - Now Available
 
-More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings+release) or the [AE Creations website](http://aecreations.sourceforge.net/clippings/install.php).
+More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings+release) or the [AE Creations website](https://aecreations.sourceforge.io/clippings/install.php).
 
-**Thunderbird users** should get [Clippings for Thunderbird 6.0](http://aecreations.sourceforge.net/clippings/install.php), compatible with Thunderbird 78.
+**Thunderbird users** should get [Clippings for Thunderbird 6.0](https://aecreations.sourceforge.io/clippings/install.php), compatible with Thunderbird 78.
 
