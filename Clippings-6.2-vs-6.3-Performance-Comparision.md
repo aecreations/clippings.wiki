@@ -7,3 +7,7 @@
 - Extension preferences page: 4.4 MB
 
 ### Memory usage in Clippings 6.3
+- Clippings extension: 
+- Clippings Manager: 
+- New Clipping popup window: 
+- Extension preferences page: 
