@@ -10,6 +10,7 @@ Fancytree 2.33.0:
 https://github.com/mar10/fancytree/blob/v2.33.0/dist/jquery.fancytree-all-deps.min.js
 https://github.com/mar10/fancytree/blob/v2.33.0/dist/modules/jquery.fancytree.dnd5.js
 https://github.com/mar10/fancytree/blob/v2.33.0/dist/modules/jquery.fancytree.filter.js
+https://github.com/mar10/fancytree/blob/v2.33.0/dist/modules/jquery.fancytree.multi.js
 https://github.com/mar10/fancytree/blob/v2.33.0/dist/modules/jquery.fancytree.wide.js
 https://github.com/mar10/fancytree/blob/v2.33.0/dist/skin-win8/ui.fancytree.min.css
 
