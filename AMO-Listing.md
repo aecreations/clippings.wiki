@@ -1,4 +1,4 @@
-Saves and manages frequently-entered text for later pasting into web page forms in Firefox or email messages in Thunderbird.  Pasting a clipping is accomplished with just two mouse clicks, eliminating the hassle of retyping or repetitive copying and pasting.
+Saves and manages frequently-entered text for later pasting into web page forms in Firefox.  Paste a clipping with just two mouse clicks, and avoid the hassle of retyping or repetitive copying and pasting.
 
 **Thunderbird users** can download Clippings for Thunderbird from [Add-ons for Thunderbird](https://addons.thunderbird.net/en-US/thunderbird/addon/clippings-tb/) or the AE Creations website (https://aecreations.io/clippings/index.php).
 
@@ -12,7 +12,7 @@ Saves and manages frequently-entered text for later pasting into web page forms 
 
 &bull; Make your important clippings stand out with color labels
 
-&bull; Assign shortcut keys to clippings for quicker pasting. Just press ALT+SHIFT+Y (Command+Shift+Y on macOS), then the shortcut key.  The keyboard paste key can be changed from Clippings preferences.
+&bull; Assign shortcut keys to clippings for quicker pasting. Just press ALT+SHIFT+Y (Command+Shift+Y on macOS), then the shortcut key.  The keyboard paste key can be changed from Add-ons Manager.
 
 &bull; Locate the clipping you want to paste by typing its name and selecting it from an autocomplete menu
 
@@ -28,7 +28,7 @@ To learn more, visit the Clippings page on the AE Creations website: https://aec
 
 **Supported Languages:**
 
-English (United States), Chinese (Simplified).
+English (United States), Chinese (Simplified), German.
 
 Do you want Clippings in your language?  If you are fluent in English and another world language and would like to help update or add a new translation, consider contributing a translation here: https://crowdin.com/project/clippings
 
